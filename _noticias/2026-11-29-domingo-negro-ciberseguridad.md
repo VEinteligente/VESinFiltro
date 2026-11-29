@@ -19,7 +19,7 @@ Tras varios incidentes de seguridad y filtraciones recientes en instituciones ve
 
 ## Presunto hackeo al SAIME
 
-Un actor de amenaza asegura haber accedido a múltiples sistemas del SAIME y exige un pago de rescate. Afirma haber cifrado bases de datos clave de la institución y amenaza con publicar los datos biométricos de todos los venezolanos.
+Un actor de amenaza asegura haber accedido a múltiples sistemas del SAIME y exige un pago de rescate, en un aparente ataque de ransomware. Afirma haber cifrado bases de datos clave de la institución y amenaza con publicar los datos biométricos de todos los venezolanos.
 
 Esto se conoció a las 4:50 a. m., hora de Venezuela, en un canal del actor de amenaza, que dio un plazo de 15 días para ser contactado:
 
