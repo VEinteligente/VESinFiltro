@@ -29,6 +29,8 @@ Esto se conoció a las 4:50 a. m., hora de Venezuela, en un canal del actor de a
 
 Como prueba, publicó una muestra que incluye varias huellas dactilares e información verosímil sobre la infraestructura de servidores y sistemas del SAIME.
 
+![Cuadrícula de archivos de imágenes de huellas dactilares, pixeladas. Muestra de huellas publicada por el actor de amenaza, anonimizada por VE sin Filtro](/res/post_img/2026-11-29/muestra-huellas-saime.png)
+
 En este ataque también parecen haber sido comprometidos sistemas de la empresa Ex-Clé y, posiblemente, sistemas relacionados con la plataforma Biopago.
 
 ## Sistemas administrativos de alcaldías y fundaciones del Estado
@@ -40,6 +42,8 @@ Los sitios desfigurados incluyen:
 - sigesp.sigat.net
 - gran-sabana.sigatplus.net
 - alcaldiaccs.sigatplus.net
+
+![Página desfigurada con el mensaje «SAIME ha sido cifrado». Captura del sitio alcaldiaccs.sigatplus.net (SIGESP)](/res/post_img/2026-11-29/captura-sigesp-alcaldiaccs.png)
 
 Los hackers aseguran tener acceso a bases de datos de:
 
