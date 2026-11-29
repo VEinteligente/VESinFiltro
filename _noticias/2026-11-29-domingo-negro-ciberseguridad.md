@@ -9,7 +9,7 @@ subtype: Aviso de seguridad
 topics: ["Ciberseguridad y protección de datos", "Datos personales"]
 lang: es
 image: /res/post_img/2026-11-29-domingo-negro-ciberseguridad.png
-image_alt: "Alerta de VE sin Filtro del 29 de noviembre de 2026: Domingo negro de la ciberseguridad. Alegan hackeos al SAIME, MinCyT e instancias del SIGESP"
+image_alt: "Alerta de VE sin Filtro del 29 de noviembre de 2026: Domingo negro de la ciberseguridad. Alegan hackeos al SAIME, MinCyT e instancias del SIGESP. A la derecha, muestra de huellas dactilares publicada por el actor de amenaza, anonimizada por VE sin Filtro"
 image_width: 1600
 image_height: 840
 ---
