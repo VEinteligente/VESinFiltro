@@ -37,10 +37,11 @@ Como prueba, publicó una muestra que incluye varias huellas dactilares e inform
 - Fecha
 - Vuelos
 - Origen y destino
+- Puerto de entrada o salida
 
 ![Tabla de registros de movimientos migratorios con entradas y salidas por el aeropuerto de Maiquetía, fechas, vuelos y aerolíneas; los datos de identidad están difuminados. Muestra publicada por el actor de amenaza, anonimizada por VE sin Filtro](/res/post_img/2026-11-29/muestra-movimientos-migratorios.png)
 
-No hemos podido verificar estas afirmaciones.
+La muestra solo incluye entradas y salidas de 2005, pero llama la atención que identifica el aeropuerto de Maiquetía como «Aeropuerto Internacional Simón Bolívar de Maiquetía *Viejo*».
 
 De confirmarse, estaríamos ante una de las exposiciones de datos más graves registradas en Venezuela. El SAIME concentra datos de identidad y migración de los venezolanos: cédulas, pasaportes, huellas, fotos y entradas y salidas del país.
 
@@ -51,11 +52,11 @@ De confirmarse, estaríamos ante una de las exposiciones de datos más graves re
 
 El Estado venezolano tiene la responsabilidad de proteger los datos de sus ciudadanos, y de informar con transparencia qué ocurrió y qué datos están comprometidos. Lamentablemente, ante graves filtraciones en el pasado no ha actuado de manera transparente ni responsable.
 
-En este ataque también parecen haber sido comprometidos sistemas de la empresa Ex-Clé. Los atacantes también enumeraron múltiples sistemas relacionados con la plataforma Biopago, pero se desconoce si fueron vulnerados.
+En este ataque también parecen haber sido comprometidos sistemas de la empresa **Ex-Clé.** Los atacantes también enumeraron múltiples sistemas relacionados con la plataforma **Biopago,** pero se desconoce si fueron vulnerados.
 
 ## Sistemas administrativos de alcaldías y fundaciones del Estado
 
-El mismo actor de amenaza desfiguró (*defacement*) las páginas de varias instancias de SIGESP, un software de administración y contabilidad usado por instituciones de la administración pública. El actor de amenaza lo hizo público a las 00:08 del domingo.
+El mismo actor de amenaza desfiguró (*defacement*) las páginas de varias instancias de **SIGESP**, un software de administración y contabilidad usado por instituciones de la administración pública. El actor de amenaza lo hizo público a las 00:08 del domingo.
 
 Los sitios desfigurados incluyen:
 
