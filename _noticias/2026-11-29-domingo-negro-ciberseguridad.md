@@ -45,9 +45,9 @@ No hemos podido verificar estas afirmaciones.
 De confirmarse, estaríamos ante una de las exposiciones de datos más graves registradas en Venezuela. El SAIME concentra datos de identidad y migración de los venezolanos: cédulas, pasaportes, huellas, fotos y entradas y salidas del país.
 
 - **El daño sería permanente.** A diferencia de las contraseñas filtradas, que se pueden cambiar, las huellas dactilares son permanentes. Quien tenga el juego completo de huellas de una persona lo tendrá de por vida, en un país donde la huella se usa para autenticar pagos, trámites y otros procesos de verificación de identidad.
-- **Afectaría a toda la población.** La amenaza no es contra un grupo de usuarios de un servicio, sino contra los datos biométricos de todos los venezolanos, incluidos quienes viven fuera del país.
-- **Pondría en riesgo a personas perseguidas.** Los movimientos migratorios permiten reconstruir cuándo y por dónde entró o salió alguien del país. En manos de terceros, esto implica una vulneración de la privacidad que, además, puede exponer especialmente a personas que han huido de abusadores, de acoso y de otras situaciones de riesgo.
+- **Afectaría a toda la población.** La amenaza no es contra un grupo de usuarios de un servicio, sino, potencialmente, contra los datos biométricos de todos los venezolanos, incluidos quienes viven fuera del país, si se confirma que esa es la escala.
 - **Facilitaría el fraude y la suplantación de identidad** a gran escala, dentro y fuera de Venezuela, con los datos de, potencialmente, casi todos los venezolanos: huellas, fotos y documentos de identidad, como cédulas y pasaportes.
+- **Pondría a personas en riesgo.** Los movimientos migratorios permiten reconstruir cuándo y por dónde entró o salió alguien del país, además de su origen y destino. En manos de terceros, esto implica una vulneración de la privacidad que, además, puede exponer especialmente a personas que han huido de abusadores, de acoso y de otras situaciones de riesgo.
 
 El Estado venezolano tiene la responsabilidad de proteger los datos de sus ciudadanos, y de informar con transparencia qué ocurrió y qué datos están comprometidos. Lamentablemente, ante graves filtraciones en el pasado no ha actuado de manera transparente ni responsable.
 
