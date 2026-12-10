@@ -301,9 +301,11 @@ a.row-t:hover { color: var(--burg); }
 .prose p, .prose ul, .prose ol, .prose dl { margin: 0 0 22px; }
 .prose li { margin-bottom: 6px; }
 /* Heading scale: each level reads as a different thing, and none is smaller than the 19px body.
-   h2 opens a section (mono, hairline above); h3 is a bold subhead; h4 is an uppercase label with the square. */
-.prose h1, .prose h2 { margin: 60px 0 18px; padding-top: 22px; border-top: 1px solid var(--border); font-family: var(--mono); font-size: 31px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.2; }
-.prose > h1:first-child, .prose > h2:first-child { padding-top: 0; border-top: 0; }
+   h2 opens a section (mono); h3 is a bold subhead; h4 is an uppercase label with the square. */
+.prose h1, .prose h2 { margin: 40px 0 16px; font-family: var(--mono); font-size: 31px; font-weight: 500; letter-spacing: -0.015em; line-height: 1.2; }
+/* Reports are long: there each section also gets a hairline above and more air. Short notes do not. */
+.rp-body h1, .rp-body h2 { margin: 60px 0 18px; padding-top: 22px; border-top: 1px solid var(--border); }
+.rp-body > h1:first-child, .rp-body > h2:first-child { padding-top: 0; border-top: 0; }
 .prose h3 { margin: 40px 0 12px; font-size: 24px; font-weight: 700; letter-spacing: -0.01em; line-height: 1.25; }
 .prose h4, .prose h5, .prose h6 { margin: 34px 0 10px; font-size: 14px; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; line-height: 1.4; }
 .prose h4::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 10px; background: var(--burg); }
@@ -312,7 +314,7 @@ a.row-t:hover { color: var(--burg); }
 /* Figure titles are captions, not part of the heading scale. */
 .prose [role="figure"] h4 { margin: 0 0 4px; font-size: 16px; font-weight: 600; letter-spacing: 0; text-transform: none; line-height: 1.35; }
 .prose [role="figure"] h4::before { content: none; }
-@media (max-width: 600px) { .prose h1, .prose h2 { margin-top: 48px; font-size: 26px; } .prose h3 { font-size: 22px; } }
+@media (max-width: 600px) { .prose h1, .prose h2 { font-size: 26px; } .rp-body h1, .rp-body h2 { margin-top: 48px; } .prose h3 { font-size: 22px; } }
 .prose a { text-decoration-color: var(--burg); text-underline-offset: 3px; }
 .prose img { display: block; margin: 8px auto; }
 .prose p.cover img { width: 100%; }
