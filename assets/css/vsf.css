@@ -285,6 +285,7 @@ a.row-t:hover { color: var(--burg); }
 .rp-grid { display: grid; grid-template-columns: minmax(0, 800px) 340px; justify-content: space-between; gap: 72px; align-items: start; padding-block: 48px 88px; }
 .rp-side { display: flex; flex-direction: column; gap: 28px; position: sticky; top: 24px; }
 .box { background: var(--surface); border: 1px solid var(--border); padding: 22px; display: flex; flex-direction: column; gap: 10px; }
+.box[hidden] { display: none; }
 .box h2 { margin: 0 0 4px; font-size: 12px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--sec); }
 .toc { list-style: none; margin: 0; padding: 0; }
 .toc li { display: grid; grid-template-columns: minmax(0, 1fr) 36px; gap: 12px; padding: 9px 0; border-top: 1px solid var(--hair); font-size: 14px; line-height: 1.4; }
