@@ -189,7 +189,7 @@ A estos se suman trolls de derechos de autor que buscan monetizar el uso de prá
 
 En la segunda mitad de 2026 Ve sin Filtro ha atendido 23 casos de suspensiones o contenidos eliminados de plataformas de redes sociales, especialmente Instagram, por reclamos fraudulentos o cuestionables por supuestas violaciones de derechos de autor contra cuentas que difunden contenido crítico e informativo.
 
-Algunos de los medios más importantes del país se han visto afectados por este tipo de acciones. Hemos podido ayudar a que se recuperaran cuentas como las de El pitazo, la Gran Aldea, Armando.info, Rafael Santiago, Válvula Política y Kilómetro Internacional, entre otras, que se vieron afectadas por estas acciones.
+Algunos de los medios más importantes del país se han visto afectados por este tipo de acciones. Hemos podido ayudar a que se recuperaran cuentas como las de El Pitazo, La Gran Aldea, Armando.info, Rafael Santiago, Válvula Política y Kilómetro Internacional, entre otras, que se vieron afectadas por estas acciones.
 
 #### Ataques para censurar
 
@@ -209,7 +209,7 @@ Las [vulneraciones a SAIME](/noticias/2026-11-29-domingo-negro-ciberseguridad/) 
 
 Mientras esto todavía está siendo analizado, el SAIME anuncia que va a permitir recuperar credenciales de acceso mediante reconocimiento facial.
 
-Si estos datos, incluyendo el juego de todas las huellas dactilares de los venezolanos, llegaran a estar públicamente accesibles, el impacto sería irreversible. Y probablemente obligaría a cambiar cíómo el Estado y empresas validan documentos y transacciones cuando una firma no es suficiente.
+Si estos datos, incluyendo el juego de todas las huellas dactilares de los venezolanos, llegaran a estar públicamente accesibles, el impacto sería irreversible. Y probablemente obligaría a cambiar cómo el Estado y empresas validan documentos y transacciones cuando una firma no es suficiente.
 
 Por otro lado, es alarmante que distintos actores de amenaza estén ofreciendo la [base de datos del sistema del INTT](/noticias/2026-11-25-filtracion-datos-intt/) incluyendo contraseñas. Estas contraseñas están protegidas tan débilmente que es trivial obtenerlas en la mayoría de los casos (MD5 sin *salt*). Esto junto a correos electrónicos, datos de identificación como número de cédula, licencias, vehículos y el tipo de sangre.
 
