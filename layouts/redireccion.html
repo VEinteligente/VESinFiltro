@@ -1,0 +1,14 @@
+{{- /* A page whose redirect_to sends the reader elsewhere, as jekyll-redirect-from writes it. On Cloudflare Pages,
+_redirects answers first with a 301 (layouts/home.redirects). */ -}}
+{{- $a := .Params.redirect_to -}}
+<!DOCTYPE html>
+<html lang="en-US">
+  <meta charset="utf-8">
+  <title>Redirecting&hellip;</title>
+  <link rel="canonical" href="{{ $a }}">
+  <script>location="{{ $a }}"</script>
+  <meta http-equiv="refresh" content="0; url={{ $a }}">
+  <meta name="robots" content="noindex">
+  <h1>Redirecting&hellip;</h1>
+  <a href="{{ $a }}">Click here if you are not redirected.</a>
+</html>

@@ -10,6 +10,7 @@ What it changes (everything else in the front matter is kept as it is):
   sites, type    -> sitios, tipo (Hugo reserves both: `type` picks the template folder)
   layout: page   -> layout: pagina (page.html is Hugo's template for all regular pages)
   redirect_from  -> aliases
+  redirect_to    -> layout: redireccion (a page that sends the reader to that address; _redirects adds a 301)
   date           -> RFC 3339 in America/Caracas, as Jekyll shows it; from the filename when missing
   {: .a .b}      -> {.a .b}         (kramdown block attributes to Goldmark)
   pipe tables only kramdown reads (no |---| line, or two header rows) -> the HTML table kramdown renders
@@ -164,6 +165,8 @@ def convertir(origen, destino, extra=None):
         r = [x for x in (r if isinstance(r, list) else [r]) if x]
         if r:
             fm["aliases"] = r
+    if fm.get("redirect_to"):
+        fm["layout"] = "redireccion"
     fecha = fecha_iso(fm.get("date"), origen)
     if fecha:
         fm["date"] = fecha

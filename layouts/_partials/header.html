@@ -7,13 +7,13 @@
 {{- $nav := printf `
 <a href="%s"%s data-t-es="%s" data-t-en="%s">%s</a>
 <a href="%s"%s data-t-es="%s" data-t-en="%s">%s</a>
-<a href="%s"%s data-t-es="%s" data-t-en="%s">%s</a>
+<a href="https://conexionsegura.org/guias/?tema=censura#guias" data-t-es="%s" data-t-en="%s">%s <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
 <a href="%s"%s data-t-es="%s" data-t-en="%s">%s</a>
 <a href="https://bloqueos.vesinfiltro.org/" data-t-es="%s" data-t-en="%s">%s <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17L17 7"/><path d="M8 7h9v9"/></svg></a>
 `
   (cond (eq $L "en") ("/en/publications/" | relURL) ("/publicaciones/" | relURL)) (cond (eq $seccion "publicaciones") ` aria-current="page"` "") $es.nav_publicaciones $en.nav_publicaciones $t.nav_publicaciones
   ($t.url_reportes | default "/reportes/" | relURL) (cond (eq $seccion "reportes") ` aria-current="page"` "") $es.nav_reportes $en.nav_reportes $t.nav_reportes
-  ("/bloqueos/" | relURL) (cond (eq $seccion "guias") ` aria-current="page"` "") $es.nav_guias $en.nav_guias $t.nav_guias
+  $es.nav_guias $en.nav_guias $t.nav_guias
   (cond (eq $L "en") ("/en/about/" | relURL) ("/nosotros/" | relURL)) (cond (eq $seccion "nosotros") ` aria-current="page"` "") $es.nav_nosotros $en.nav_nosotros $t.nav_nosotros
   $es.nav_lista $en.nav_lista $t.nav_lista | safeHTML }}
 {{- $red := "" }}
