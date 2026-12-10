@@ -1,6 +1,6 @@
 ---
 layout: reporte
-title: "Desde bloqueos y vigilancia hasta la fuga de datos personales, siguen violando los derechos humanos en el entorno digital"
+title: "Los bloqueos, la vigilancia y la exposición de datos personales vulneran los derechos humanos en Venezuela"
 excerpt: "Reporte de VE sin Filtro por el Día Internacional de los Derechos Humanos. El Estado venezolano sigue violando los derechos humanos de manera generalizada usando tecnología. Aunque 47 sitios web fueron desbloqueados en 2026, 96 siguen bloqueados, la vigilancia sigue activa y los datos personales de los venezolanos siguen desprotegidos frente a filtraciones y hackeos."
 permalink: /noticias/2026-12-10-derechos-humanos-entorno-digital/
 date:   2026-12-10 09:00:00 -0400
@@ -103,7 +103,7 @@ El Ejecutivo demostró que podía levantar en poco tiempo restricciones que hab�
 
 ### Qué sigue bloqueado
 
-**96 sitios web siguen bloqueados en al menos una de las principales operadoras [monitoreadas por Ve sin Filtro](https://bloqueos.vesinfiltro.org/), incluyendo 25 sitios web de noticias operativos que están censurados.** Luego de los recientes desbloqueos, la estatal CANTV ya no es el ISP que aplica la mayor cantidad de bloqueos, probablemente por la comunicación imprecisa de CONATEL y aplicación desigual de las medidas por parte de los proveedores e internet.
+**96 sitios web siguen bloqueados en al menos una de las principales operadoras [monitoreadas por Ve sin Filtro](https://bloqueos.vesinfiltro.org/), incluyendo 25 sitios web de noticias operativos que están censurados.** Luego de los recientes desbloqueos, la estatal CANTV ya no es el ISP que aplica la mayor cantidad de bloqueos, sino Digitel, bloqueando 76 sitios web y 93 dominios. La discrepancia viene en parte por la comunicación imprecisa de CONATEL y aplicación desigual de las medidas por parte de los proveedores e internet.
 
 
 <div class="vsf-chart" role="figure" aria-label="Sitios bloqueados por proveedor: Digitel 76; Inter 71; Movistar 71; CANTV 69; Netuno 42; Airtek 16">
@@ -121,15 +121,15 @@ El Ejecutivo demostró que podía levantar en poco tiempo restricciones que hab�
 
 Siguen bloqueados 25 sitios de noticias activos, y también mantienen medidas restrictivas algunos que han cerrado. Contando cada dominio (direcciones como vesinfiltro.com y vesinfiltro.org), llegan a 40 dominios de páginas de noticias bloqueadas.
 
-Entre los medios más destacados bloqueados están [Armando.Info](https://armando.info), el principal medio de periodismo de investigación de Venezuela, Infobae, NTN24, EVTV, PBS, entre otros.
+Entre los medios  bloqueados están [Armando.Info](https://armando.info), el principal medio de periodismo de investigación de Venezuela, Infobae, NTN24, EVTV, PBS, entre otros.
 
 Hay algunos cambios que probablemente responden a errores atribuibles a la implementación de la censura, como VPITV que solo recuperó acceso en Airtek. Punto de Corte y The Wall Street Journal fueron desbloqueados en algunos ISP significativamente después que en la mayoría de los otros ISP.
 
-En cambio, El Pitazo, Efecto Cocuyo, Tal Cual, Runrunes, La Gran Aldea, El Nacional y La Patilla están accesibles en las seis redes. Restituir el acceso amplía las fuentes disponibles y permite a los medios recuperar parte de su relación directa con los lectores.
+En cambio, El Pitazo, Efecto Cocuyo, Tal Cual, Runrunes, La Gran Aldea, El Nacional y La Patilla están accesibles en las redes de los principales proveedores. Restituir el acceso amplía las fuentes disponibles y permite a los medios recuperar parte de su relación directa con los lectores.
 
 #### Derechos humanos y sociedad civil
 
-Cinco sitios conservan restricciones. Vendata sigue bloqueado en la mayoría de los ISP, mientras que la web de la ONG Acceso a la Justicia sigue bloqueado solamente en un proveedor.
+Cinco sitios conservan restricciones. Vendata sigue bloqueado en la mayoría de los ISP, mientras que la web de la ONG Acceso a la Justicia sigue bloqueada solamente en un proveedor.
 
 En septiembre fueron desbloqueados la mayoría de los sitios web relacionados con DDHH y la sociedad civil, incluyendo Espacio Público, IPYS Venezuela, Medianálisis y el dominio original de VE sin Filtro vesinfiltro.com, además de la plataforma de recolección de firmas Change.org. Estas restricciones alcanzan a quienes necesitan consultar informes y datos públicos, documentar abusos, hacer contraloría o participar en iniciativas ciudadanas.
 
