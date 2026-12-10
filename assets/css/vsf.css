@@ -213,7 +213,8 @@ a.row-t:hover { color: var(--burg); }
 .rep-hero .body { display: flex; flex-direction: column; gap: 22px; }
 /* reports without a vertical cover: the text takes the whole width instead of the cover column */
 .rep-hero.rep-sin-portada .wrap { grid-template-columns: minmax(0, 1fr); }
-.rep-hero.rep-sin-portada h1 { font-size: 64px; max-width: 20ch; }
+/* No cover to carry the weight: the title goes bold, like the titles on the share images. */
+.rep-hero.rep-sin-portada h1 { font-size: 64px; font-weight: 700; max-width: 20ch; }
 /* wide screens: headline and summary on the left, the report's details and actions in a column on the right */
 @media (min-width: 1101px) {
   .rep-hero.rep-sin-portada .body { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 22px 72px; }
