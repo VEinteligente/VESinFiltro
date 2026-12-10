@@ -1,6 +1,7 @@
 ---
 layout: reporte
 title: "Los bloqueos, la vigilancia y la exposición de datos personales vulneran los derechos humanos en Venezuela"
+title_marked: "Los *bloqueos*, la *vigilancia* y la *exposición de datos personales* vulneran los derechos humanos en Venezuela"
 excerpt: "Reporte de VE sin Filtro por el Día Internacional de los Derechos Humanos. El Estado venezolano sigue violando los derechos humanos de manera generalizada usando tecnología. Aunque 47 sitios web fueron desbloqueados en 2026, 96 siguen bloqueados, la vigilancia sigue activa y los datos personales de los venezolanos siguen desprotegidos frente a filtraciones y hackeos."
 permalink: /noticias/2026-12-10-derechos-humanos-entorno-digital/
 date:   2026-12-10 09:00:00 -0400
