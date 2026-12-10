@@ -18,6 +18,13 @@ report:
   cover: /res/reportes/2026-derechos-entorno-digital-es.jpg
   cover_in_header: false
 ---
+<style>
+/* Call to action to the blocking list on bloqueos.vesinfiltro.org */
+article.post-content .vsf-cta { margin: 8px 0 32px; padding: 20px 22px; border: 1px solid var(--border); border-left: 4px solid var(--burg); background: var(--surface); display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+article.post-content .vsf-cta p { margin: 0; flex: 1 1 320px; }
+article.post-content .vsf-cta .btn { flex: 0 0 auto; }
+</style>
+
 El Estado venezolano sigue violando los derechos humanos de manera generalizada usando tecnología. A pesar de que en los últimos meses Ve sin Filtro ha podido documentar algunos avances, no existen garantías de que la reducción en el número de portales bloqueados no sea revertida; mientras que en otras áreas del ecosistema digital, la vulneración a derechos sigue igual o peor.
 
 El cambio en la conducción del poder y los avances producto de las presiones de la sociedad civil no han acabado con los mecanismos de censura ni de vigilancia. Ambos siguen operativos.
@@ -44,7 +51,7 @@ El Ejecutivo demostró que podía levantar en poco tiempo restricciones que hab�
 
 ### Qué sigue bloqueado
 
-**97 sitios web siguen bloqueados en al menos una de las principales operadoras monitoreadas por Ve sin Filtro, incluyendo 26 sitios web de noticias operativos que están censurados.** Luego de los recientes desbloqueos, la estatal CANTV ya no es el ISP que aplica la mayor cantidad de bloqueos, probablemente por la comunicación imprecisa de CONATEL y aplicación desigual de las medidas por parte de los proveedores e internet.
+**97 sitios web siguen bloqueados en al menos una de las principales operadoras [monitoreadas por Ve sin Filtro](https://bloqueos.vesinfiltro.org/), incluyendo 26 sitios web de noticias operativos que están censurados.** Luego de los recientes desbloqueos, la estatal CANTV ya no es el ISP que aplica la mayor cantidad de bloqueos, probablemente por la comunicación imprecisa de CONATEL y aplicación desigual de las medidas por parte de los proveedores e internet.
 
 <div class="table-responsive" markdown="1">
 
@@ -59,6 +66,11 @@ El Ejecutivo demostró que podía levantar en poco tiempo restricciones que hab�
 | **En al menos un ISP** | **97** | **134** |
 {: .vsf-table .vsf-numbers}
 
+</div>
+
+<div class="vsf-cta">
+<p><b>¿Está bloqueado un sitio en tu proveedor de internet?</b> Consulta la lista completa de sitios y dominios bloqueados en Venezuela, con la técnica de bloqueo y su estado en cada proveedor, en bloqueos.vesinfiltro.org.</p>
+<a class="btn btn--solid" href="https://bloqueos.vesinfiltro.org/">Ver la lista de bloqueos</a>
 </div>
 
 #### Medios de comunicación
