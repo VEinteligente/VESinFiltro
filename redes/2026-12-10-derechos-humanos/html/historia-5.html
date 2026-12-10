@@ -1,0 +1,56 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,300;9..40,400;9..40,500;9..40,600;9..40,700&family=DM+Mono:wght@400;500&display=block');
+*{margin:0;padding:0;box-sizing:border-box}
+html,body{background:#050405}
+.c{position:relative;overflow:hidden;width:var(--w);height:var(--h);background:#050405;color:#f3efee;font-family:'DM Sans',sans-serif;font-optical-sizing:auto}
+.c:before{content:"";position:absolute;inset:0;background-image:radial-gradient(rgba(255,255,255,.13) 1.2px,transparent 1.6px);background-size:12px 12px;-webkit-mask-image:radial-gradient(ellipse 60% 55% at 0% 0%,#000 0%,transparent 100%)}
+.c:after{content:"";position:absolute;inset:0;background:radial-gradient(ellipse 70% 60% at 100% 100%,rgba(190,22,44,.6),rgba(120,10,25,.2) 55%,transparent 80%)}
+.d2{position:absolute;inset:0;z-index:1;background-image:radial-gradient(rgba(230,60,80,.33) 1.2px,transparent 1.6px);background-size:12px 12px;-webkit-mask-image:radial-gradient(ellipse 55% 50% at 100% 100%,#000 0%,transparent 100%)}
+.in{position:absolute;z-index:2;inset:0;padding:var(--pad);display:flex;flex-direction:column}
+.top{display:flex;justify-content:space-between;align-items:center}
+.top img{height:var(--logo)}
+.mono{font-family:'DM Mono',monospace}
+.n{font-size:calc(var(--s)*.8);letter-spacing:.08em;color:#b9b3b3}
+.k{display:flex;align-items:center;gap:.7em;font-weight:600;letter-spacing:.16em;text-transform:uppercase;font-size:var(--s)}
+.k i{flex:none;display:inline-block;width:.6em;height:.6em;background:#e03a48}
+h1{font-weight:600;letter-spacing:-.012em;line-height:1.07}
+h1 b,.r{color:#e03a48}
+h1 b{font-weight:700}
+.g{color:#3fbf73}
+p.sub{color:#cfc9c9;line-height:1.3}
+.stats{display:grid;grid-template-columns:1fr 1fr;border-top:2px solid #f3efee}
+.stats>div{padding:.55em .2em .7em 0;border-bottom:1px solid rgba(255,255,255,.16)}
+.stats b{display:block;font-size:2.6em;font-weight:700;line-height:1;letter-spacing:-.03em}
+.stats span{display:block;margin-top:.35em;font-size:.62em;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#cfc9c9;line-height:1.25;padding-right:.8em}
+.bars{display:flex;flex-direction:column;gap:.5em}
+.bar{display:grid;grid-template-columns:5.2em 1fr 2.2em;align-items:center;gap:.6em}
+.bar .l{font-weight:600}
+.bar .t{height:1.05em;background:rgba(255,255,255,.08)}
+.bar .t i{display:block;height:100%;background:#e03a48}
+.bar .v{font-family:'DM Mono',monospace;text-align:right}
+ul.li{list-style:none;display:flex;flex-direction:column;gap:.55em}
+ul.li li{position:relative;padding-left:1.1em;line-height:1.25}
+ul.li li:before{content:"";position:absolute;left:0;top:.42em;width:.45em;height:.45em;background:#e03a48}
+ol.st{list-style:none;counter-reset:s;display:flex;flex-direction:column;gap:.7em}
+ol.st li{counter-increment:s;display:grid;grid-template-columns:1.8em 1fr;gap:.5em;line-height:1.25}
+ol.st li:before{content:counter(s);font-family:'DM Mono',monospace;color:#e03a48;font-weight:500}
+.grp{margin-bottom:.9em}
+.grp h3{font-family:'DM Mono',monospace;font-weight:500;font-size:.62em;letter-spacing:.12em;text-transform:uppercase;color:#e03a48;margin-bottom:.25em}
+.grp p{line-height:1.25}
+.chips{display:flex;flex-wrap:wrap;gap:.4em}
+.chips span{border:1px solid rgba(255,255,255,.35);padding:.2em .55em;font-family:'DM Mono',monospace;font-size:.8em}
+.big{font-weight:700;letter-spacing:-.04em;line-height:.9;color:#e03a48}
+.foot{display:flex;justify-content:space-between;align-items:flex-end;margin-top:auto}
+.foot .h{font-size:calc(var(--s)*.9);font-family:'DM Mono',monospace;text-align:right;line-height:1.35;letter-spacing:.03em}
+.box{border:2px dashed rgba(255,255,255,.45);display:flex;align-items:center;justify-content:center;text-align:center;color:#b9b3b3;font-family:'DM Mono',monospace;letter-spacing:.06em}
+.sp{flex:1}
+
+:root{--w:1080px;--h:1920px;--pad:170px 90px 220px;--logo:44px;--s:28px}</style></head>
+<body><div class="c"><div class="d2"></div><div class="in"><div class="top"><img src="logo.svg"></div>
+<div class="sp"></div>
+<div class="k" style="font-size:30px"><i></i>Reporte</div>
+<h1 style="margin-top:30px;font-size:96px">Lee el <b>reporte completo</b></h1>
+<p class="sub" style="margin-top:34px;font-size:44px">Bloqueos, vigilancia, datos personales y lo que exigimos.</p>
+<div class="box" style="margin-top:80px;height:200px;font-size:30px">STICKER DE ENLACE<br>vesinfiltro.org</div>
+<div class="sp"></div>
+</div></div></body></html>

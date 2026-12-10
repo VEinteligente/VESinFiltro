@@ -189,11 +189,11 @@ A estos se suman trolls de derechos de autor que buscan monetizar el uso de prá
 
 En la segunda mitad de 2026 Ve sin Filtro ha atendido 23 casos de suspensiones o contenidos eliminados de plataformas de redes sociales, especialmente Instagram, por reclamos fraudulentos o cuestionables por supuestas violaciones de derechos de autor contra cuentas que difunden contenido crítico e informativo.
 
-Algunos de los medios más importantes del país se han visto afectados por este tipo de acciones. Hemos podido ayudar a que se recuperaran cuentas como las de El Pitazo, La Gran Aldea, Armando.info, Rafael Santiago, Válvula Política y Kilómetro Internacional, entre otras, que se vieron afectadas por este tipo acciones.
+Algunos de los medios más importantes del país se han visto afectados por este tipo de acciones. Hemos podido ayudar a que se recuperaran cuentas como las de El pitazo, la Gran Aldea, Armando.info, Rafael Santiago, Válvula Política y Kilómetro Internacional, entre otras, que se vieron afectadas por estas acciones.
 
 #### Ataques para censurar
 
-El 5 de diciembre, el medio El Diario sufrió un ataque en el que un actor de amenaza entró al sistema de gestión de contenidos de su web eldiario.com y borró cinco noticias. Afortunadamente el medio pudo volver a publicar el contenido desde sus respaldos. Este ataque se suma a un patrón más frecuente de ataques de denegación de servicio que hemos observado de forma reiterada.
+El 5 de diciembre, el medio El Diario sufrió un ataque en el que un actor de amenaza entró al sistema de gestión de contenidos de su web eldiario.com y borró cinco noticias. Afortunadamente el medio pudo volver a publicar el contenido desde sus respaldos. Este ataque se suma a otro patrón más frecuente de ataques de denegación de servicio (DoS) que hemos observado de forma reiterada.
 
 ## Datos personales desprotegidos
 
@@ -201,21 +201,21 @@ Sin una ley de protección de datos personales ni una autoridad competente que l
 
 El Estado concentra algunas de las informaciones más sensibles que pueden ser tratados por terceros, incluyendo nuestros datos biométricos, financieros, de salud, entre otros.
 
-Solo en el último trimestre de 2026 hemos observado al menos 12 hackeos o filtraciones muy graves a entidades públicas como el SAIME, INTT, SAREN, [TSJ](/noticias/2026-11-06-filtracion-correos-tsj/), IPASME, entre otros. La gran mayoría de estas fueron confirmadas o hay alta confianza de que son reales, aunque no se puedan confirmar todos los detalles que alegan los actores de amenaza.
+Solo en el último trimestre de 2026 hemos observado al menos 12 hackeos o filtraciones muy graves a entidades públicas como el SAIME, INTT, SAREN, [TSJ](/noticias/2026-11-06-filtracion-correos-tsj/), IPASME, entre otros. La gran mayoría de estas fueron confirmadas o hay alta confianza de que son reales, aunque no se puedan verificar todos los detalles que alegan los actores de amenaza.
 
-En ninguno de estos casos, como tampoco ha hecho en casos anteriores ha aclarado la situación o respondido de manera responsable a estos incidentes. Más de una vez, entidades públicas fueron vulneradas de forma repetida y la entidad responsable de coordinar la respuesta a incidentes de seguridad, VenCERT, parte de SUSCERTE, con frecuencia no responde a alertas de vulnerabilidades.
+En ninguno de estos casos, como tampoco en anteriores, el Estado ha aclarado la situación o respondido de manera responsable a estos incidentes. Más de una vez, entidades públicas fueron vulneradas de forma repetida y el órgano responsable de coordinar la respuesta a incidentes de seguridad, VenCERT, parte de SUSCERTE, con frecuencia no responde a alertas de vulnerabilidades.
 
-Las [vulneraciones al SAIME](/noticias/2026-11-29-domingo-negro-ciberseguridad/) son excepcionalmente graves. Si se confirma lo que alega el actor responsable del hackeo, estarían en riesgo todos los datos de identidad de los venezolanos, datos biométricos incluyendo fotos y las 10 huellas dactilares, firmas digitalizadas, toda la información de pasaportes, todos los movimientos migratorios (entradas y salidas al país), datos filiatorios y más; incluyendo datos de menores de edad.
+Las [vulneraciones a SAIME](/noticias/2026-11-29-domingo-negro-ciberseguridad/) son excepcionalmente graves. Si se confirma lo que alega el actor responsable del hackeo, estarían en riesgo todos los datos de identidad de los venezolanos, datos biométricos incluyendo fotos y las 10 huellas dactilares, firmas digitalizadas, toda la información de pasaportes, todos los movimientos migratorios (entradas y salidas al país), datos filiatorios y más; incluyendo datos de menores de edad.
 
-Mientras esto todavía está siendo analizado, SAIME anuncia que va a permitir recuperar credenciales de acceso mediante reconocimiento facial.
+Mientras esto todavía está siendo analizado, el SAIME anuncia que va a permitir recuperar credenciales de acceso mediante reconocimiento facial.
 
-Si estos datos incluyendo el juego todas las huellas dactilares, llegaran a estar públicamente accesibles, el impacto sería irreversible. Y probablemente obligaría a cambiar como el Estado y empresas validan documentos y transacciones cuando una firma no es suficiente.
+Si estos datos, incluyendo el juego de todas las huellas dactilares de los venezolanos, llegaran a estar públicamente accesibles, el impacto sería irreversible. Y probablemente obligaría a cambiar cíómo el Estado y empresas validan documentos y transacciones cuando una firma no es suficiente.
 
-Por otro lado, es alarmante que distintos actores de amenaza estén ofreciendo la [base de datos del sistema del INTT](/noticias/2026-11-25-filtracion-datos-intt/) incluyendo contraseñas. Estas contraseñas están protegidas tan débilmente que es trivial obtenerlas en la mayoría de los casos (MD5 sin *salt*). Esto junto a correos electrónicos, datos de identificación como número de cédula, licencias y vehículos y el tipo de sangre.
+Por otro lado, es alarmante que distintos actores de amenaza estén ofreciendo la [base de datos del sistema del INTT](/noticias/2026-11-25-filtracion-datos-intt/) incluyendo contraseñas. Estas contraseñas están protegidas tan débilmente que es trivial obtenerlas en la mayoría de los casos (MD5 sin *salt*). Esto junto a correos electrónicos, datos de identificación como número de cédula, licencias, vehículos y el tipo de sangre.
 
 Frente a la [filtración de las contraseñas](https://conexionsegura.org/guias/que-hacer-ante-una-filtracion/) y otros datos de usuarios del INTT, recomendamos que los usuarios cambien su contraseña en cualquier servicio o página web donde utilicen una clave igual o similar, comenzando por sus correos electrónicos, y [activar verificación de dos pasos](https://conexionsegura.org/guias/verificacion-en-dos-pasos/). Es importante [utilizar contraseñas seguras y únicas](https://conexionsegura.org/guias/contrasenas-seguras/) y estar [alerta ante posibles engaños](https://conexionsegura.org/guias/protegete-del-phishing/) que puedan usar la información filtrada para parecer genuinos.
 
-La falta de protecciones de datos personales expone también a los venezolanos, pues en el sector privado también sus datos son usados de forma frecuentemente abusiva y sin permiso. La falta de protecciones suficientes ha resultado en múltiples filtraciones a las cuales raramente la empresa reconoce el hecho, y mucho menos informando de completa, y notificando directamente a los afectados, incluyendo habiendo filtrado datos de plataformas financieras, plataformas de movilidad, proveedores de internet y otras entidades.
+La protección insuficiente de los datos personales también se manifiesta en el sector privado, donde se utilizan con frecuencia de forma abusiva y sin su autorización. También se han registrado filtraciones en plataformas financieras, servicios de movilidad y proveedores de internet, entre otras empresas. Cuando ocurren estos incidentes, las empresas rara vez los reconocen públicamente, explican su alcance o notifican directamente a las personas afectadas.
 
 El Estado mismo ha vulnerado plataformas relacionadas a movimientos políticos de oposición en años anteriores, facilitando phishing mediante manipulación del tráfico de internet o directamente mediante hackeos, como hemos reportado.
 
@@ -235,7 +235,7 @@ La vigencia de la [Ley contra el Odio](https://conexionsegura.org/publicaciones/
 
 ## El acceso a internet en Venezuela
 
-A pesar de las mejoras registradas en la calidad de las conexiones de muchos venezolanos por el aumento de conexiones de internet residencial por fibra óptica y el aumento de proveedores de internet en el país, aún no alcanzan a todos los venezolanos y siguen limitadas por debilidades de infraestructura de servicios.
+A pesar de las mejoras registradas en la calidad de las conexiones de muchos venezolanos por el aumento de conexiones de internet residencial por fibra óptica y la presencia de nuevos proveedores de internet en el país, aún no alcanzan a todos los venezolanos y siguen limitadas por debilidades de infraestructura de servicios.
 
 Adicionalmente, la falta de datos oficiales creíbles y actualizados en materia de telecomunicaciones es una barrera adicional para el desarrollo de internet en el país. Los datos más recientes publicados por CONATEL son del [último trimestre de 2025](https://conatel.gob.ve/wp-content/uploads/2026/08/Presentacion_Internet-_IV-2025.pdf).
 
@@ -249,13 +249,13 @@ En algunas comunidades se sigue dependiendo del muy deteriorado servicio ABA de 
 
 Más allá de la velocidad, la disponibilidad del servicio de internet se ha visto limitada por debilidades en la infraestructura que con frecuencia dejan desconectados a grandes números de venezolanos.
 
-El principal problema son los apagones, por un lado sin luz la inmensa mayoría de los usuarios pierden su conexión a internet residencial, además de limitar qué dispositivos pueden usar para conectarse; pero por otro lado muchos servicios de internet no funciona sin luz, incluso si el cliente pudiera alimentar a sus equipos con respaldo, muchas radiobases de telefonía celular dejan de operar al poco tiempo de estar sin luz, y dependiendo de la tecnología y la infraestructura del ISP, algunos servicios de internet dejan de funcionar también.
+El principal problema son los apagones, por un lado sin luz la inmensa mayoría de los usuarios pierden su conexión a internet residencial, además de limitar qué dispositivos pueden usar para conectarse; pero por otro lado, muchos servicios de internet no funcionan sin luz. Incluso si el cliente pudiera alimentar a sus equipos con respaldo, muchas radiobases de telefonía celular dejan de operar al poco tiempo de estar sin servicio eléctrico, y dependiendo de la tecnología y la infraestructura del ISP, algunos servicios de internet dejan de funcionar también.
 
 Otros fallos y hasta robos en la infraestructura han tenido impacto en la conectividad a internet.
 
-Durante el doble terremoto que enlutó al país en junio, el impacto en el acceso a internet en el estado La Guaira fue crítico, lo que llevó a organizaciones como la nuestra, Conexión Segura y Libre, junto a ISOC Venezuela, a desplegar conectividad de emergencia satelital en refugios, centros de salud y puntos clave.
+Durante el doble terremoto que enlutó al país en junio, el impacto en el acceso a internet en el estado La Guaira fue crítico, lo que llevó a organizaciones como la nuestra, Conexión Segura y Libre, junto a ISOC Venezuela, a desplegar conectividad de emergencia satelital en refugios, centros de salud y puntos clave. 
 
-La resiliencia de distintas redes y la velocidad de su recuperación en La Guaira podría dejar aprendizajes importantes. La conectividad en ese estado se ha ido recuperando significativamente gracias al esfuerzo de las empresas y de sus trabajadores, muchos de los cuales se vieron afectados también.
+La resiliencia de distintas redes y la velocidad de su recuperación en La Guaira podría dejar aprendizajes importantes. La conectividad en ese estado se ha ido recuperando significativamente gracias al esfuerzo de las empresas y de sus trabajadores, muchos de los cuales se vieron afectados también. 
 
 Las telecomunicaciones son infraestructura crítica para el país en todos momento y especialmente durante emergencias y se debe mejorar la estabilidad del servicio eléctrico y una red resiliente que garantice una disponibilidad mucho mayor para mantener conectados a los venezolanos.
 
