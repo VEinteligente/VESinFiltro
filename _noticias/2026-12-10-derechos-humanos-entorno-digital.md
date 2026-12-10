@@ -67,13 +67,15 @@ No hay protecciones suficientes para los datos personales de los venezolanos alm
 
 ## Censura y bloqueos
 
-El año 2026 comenzó con restricciones acumuladas durante más de 10 años, con un aumento alarmante a partir de las elecciones presidenciales de 2024. Registramos 139 sitios web bloqueados, entre ellos 65 de noticias. Las restricciones también afectaban redes sociales como X.com y Reddit, servicios de mensajería como Signal y herramientas anticensura que las personas utilizaban para informarse, compartir contenidos y organizarse como sociedad civil.
+El año 2026 comenzó con restricciones acumuladas durante más de 10 años, con un aumento alarmante a partir de las elecciones presidenciales de 2024. Registramos 142 sitios web bloqueados, entre ellos 65 de noticias. Las restricciones también afectaban redes sociales como X.com y Reddit, servicios de mensajería como Signal y herramientas anticensura que las personas utilizaban para informarse, compartir contenidos y organizarse como sociedad civil.
 
 Los cambios políticos posteriores a la captura de Nicolás Maduro el 3 de enero abrieron algunos espacios de interlocución. VE sin Filtro solicitó a la Comisión Nacional de Telecomunicaciones (CONATEL) el cese de la censura e hicimos una solicitud de información pública sobre los bloqueos, que como en años anteriores no fue respondida. También presentamos al Programa para la Paz y la Convivencia Democrática una propuesta de levantamiento general de las restricciones arbitrarias, junto con medidas para proteger la privacidad de las comunicaciones.
 
 Aunque persisten bloqueos a sitios web y plataformas en internet, en 2026 documentamos el levantamiento de 47 de ellos. El primero fue el desbloqueo de X.com que, aunque fue gradual, comenzó el 25 de junio, luego de la intensa presión de la sociedad civil, de los gobiernos de varios países e instituciones como la [Misión de Determinación de los Hechos sobre Venezuela de la ONU](https://www.ohchr.org/es/statements-and-speeches/2026/06/statement-independent-international-fact-finding-mission-bolivarian).
 
 Los desbloqueos más amplios [comenzaron en septiembre](/noticias/2026-10-06-reporte-desbloqueos/), por instrucciones del Ejecutivo en el contexto del diálogo político. 46 sitios web fueron desbloqueados desde septiembre, incluyendo medios y organizaciones que volvieron a estar al alcance de sus audiencias después de años de restricciones, en algunos casos. Este es un paso importante, pero todavía insuficiente para el restablecimiento de las libertades en internet.
+
+De los 142 sitios bloqueados al inicio del año, 46 ya no tienen ningún bloqueo y 96 siguen bloqueados en al menos una operadora. Caraota Digital recuperó sus dos dominios activos pero conserva bloqueado uno abandonado, por lo que cuenta entre los desbloqueados y entre los bloqueados. En mayo se sumó un bloqueo nuevo, el de PBS.
 
 La apertura se concentró en medios de comunicación, algunas páginas de activismo y de la sociedad civil, plataformas de comunicación, y apenas modificó las restricciones contra sitios políticos. La distribución de los desbloqueos muestra el alcance de la decisión.
 
@@ -101,7 +103,7 @@ El Ejecutivo demostró que podía levantar en poco tiempo restricciones que hab�
 
 ### Qué sigue bloqueado
 
-**97 sitios web siguen bloqueados en al menos una de las principales operadoras [monitoreadas por Ve sin Filtro](https://bloqueos.vesinfiltro.org/), incluyendo 26 sitios web de noticias operativos que están censurados.** Luego de los recientes desbloqueos, la estatal CANTV ya no es el ISP que aplica la mayor cantidad de bloqueos, probablemente por la comunicación imprecisa de CONATEL y aplicación desigual de las medidas por parte de los proveedores e internet.
+**97 sitios web siguen bloqueados en al menos una de las principales operadoras [monitoreadas por Ve sin Filtro](https://bloqueos.vesinfiltro.org/), incluyendo 25 sitios web de noticias operativos que están censurados.** Luego de los recientes desbloqueos, la estatal CANTV ya no es el ISP que aplica la mayor cantidad de bloqueos, probablemente por la comunicación imprecisa de CONATEL y aplicación desigual de las medidas por parte de los proveedores e internet.
 
 
 <div class="vsf-chart" role="figure" aria-label="Sitios bloqueados por proveedor: Digitel 77; Inter 72; Movistar 71; CANTV 69; Netuno 43; Airtek 16">
@@ -123,7 +125,7 @@ Entre los medios más destacados bloqueados están [Armando.Info](https://armand
 
 Hay algunos cambios que probablemente responden a errores atribuibles a la implementación de la censura, como VPITV que solo recuperó acceso en Airtek. Punto de Corte y The Wall Street Journal fueron desbloqueados en algunos ISP significativamente después que en la mayoría de los otros ISP.
 
-En cambio, El Pitazo, Efecto Cocuyo, Tal Cual, Runrunes, La Gran Aldea, El Nacional y La Patilla están accesibles en las siete redes. Restituir el acceso amplía las fuentes disponibles y permite a los medios recuperar parte de su relación directa con los lectores.
+En cambio, El Pitazo, Efecto Cocuyo, Tal Cual, Runrunes, La Gran Aldea, El Nacional y La Patilla están accesibles en las seis redes. Restituir el acceso amplía las fuentes disponibles y permite a los medios recuperar parte de su relación directa con los lectores.
 
 #### Derechos humanos y sociedad civil
 
@@ -133,7 +135,7 @@ En septiembre fueron desbloqueados la mayoría de los sitios web relacionados co
 
 #### Política y participación electoral
 
-13 sitios web y 17 dominios en total siguen bloqueados. Ninguno de la categoría registró un levantamiento en las siete redes. Resultados CONVZLA, con los resultados electorales de 2024 totalizados por Vente Venezuela, permanece bloqueado en al menos 5 ISP; otros dominios similares creados para evadir la censura también están bloqueados a pesar de que muchas de esas otras páginas ya no están activas.
+13 sitios web y 17 dominios en total siguen bloqueados. Solo CNE Vote quedó accesible en las seis redes. Resultados CONVZLA, con los resultados electorales de 2024 totalizados por Vente Venezuela, permanece bloqueado en al menos 5 ISP; otros dominios similares creados para evadir la censura también están bloqueados a pesar de que muchas de esas otras páginas ya no están activas.
 
 El sitio web de Vente Venezuela sigue bloqueado en Inter y Airtek. Los dominios del proceso de primarias y sitios web independientes con resultados electorales están bloqueados también. La permanencia de restricciones sobre sitios de partidos, centros de votación y resultados importa de cara a cualquier proceso electoral futuro. Las personas deben poder consultar y contrastar esa información en condiciones de igualdad.
 
