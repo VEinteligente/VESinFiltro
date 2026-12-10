@@ -228,6 +228,9 @@ a.row-t:hover { color: var(--burg); }
 .kicker { display: inline-flex; align-items: center; gap: 12px; font-size: 13px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dsec); }
 .kicker .sq { background: var(--dburg); width: 11px; height: 11px; }
 .rep-hero h1 { margin: 0; font-size: 54px; font-weight: 600; letter-spacing: -0.035em; line-height: 1.05; text-wrap: balance; }
+/* title_marked: *word* in red and bold, as on the social images; **word** with a highlighter band behind it */
+.rep-hero h1 em { font-style: normal; font-weight: 700; color: var(--dburg); }
+.rep-hero h1 strong { font-weight: inherit; background: linear-gradient(transparent 58%, color-mix(in oklch, var(--dburg) 55%, transparent) 58%); padding: 0 0.06em; -webkit-box-decoration-break: clone; box-decoration-break: clone; }
 .rep-hero .lede { margin: 0; font-size: 20px; font-weight: 300; line-height: 1.5; color: var(--dsec); max-width: 62ch; }
 .rep-meta { margin: 0; display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, max-content); gap: 6px 44px; font-size: 15px; }
 .rep-meta dt { font-size: 11px; font-weight: 600; letter-spacing: 0.12em; text-transform: uppercase; color: var(--dfaint); grid-row: 1; }

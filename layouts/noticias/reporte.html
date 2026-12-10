@@ -7,7 +7,9 @@
 {{- $serie_l := $t.reporte }}{{ with $r.series }}{{ $serie_l = index $t.series . | default . }}{{ end }}
 {{- /* Hero summary: excerpt_short when there is one, else the excerpt, trimmed */}}
 {{- $ex := partial "truncatewords.html" (dict "s" (partial "plano.html" (.Params.excerpt_short | default .Params.excerpt)) "n" 60) }}
+{{- /* title_marked: the title with emphasis for the header only (title stays plain for tabs, lists, feeds and sharing). *word* in red, **word** with a highlighter, as on the social images. */}}
 {{- $h1 := strings.Replace (strings.Replace .Title "Reporte: " "" 1) "Report: " "" 1 }}
+{{- $h1_cabecera := $h1 }}{{ with .Params.title_marked }}{{ $h1_cabecera = strings.Replace (strings.Replace . "Reporte: " "" 1) "Report: " "" 1 | markdownify | replaceRE `</?p>` "" | strings.TrimSpace }}{{ end }}
 {{- $year := .Date.Format "2006" }}
 {{- $portada_l := cond (eq $L "en") "Cover" "Portada" }}
 <section class="rep-hero on-dark ht{{ if not $portada_cabecera }} rep-sin-portada{{ end }}">
@@ -17,7 +19,7 @@
 		<div class="body">
 			<nav class="crumbs" aria-label="Ruta" style="color:var(--dsec)"><a href="{{ "/reportes/" | relURL }}" style="color:var(--dsec)">{{ $t.nav_reportes }}</a><span aria-hidden="true">/</span><span>{{ $serie_l }}</span></nav>
 			<span class="kicker"><i class="sq" aria-hidden="true"></i>{{ if $r.full_report }}{{ $t.adelanto }}{{ else }}{{ $t.reporte }}{{ end }} · {{ .Date.Format "2006-01-02" }}</span>
-			<h1>{{ $h1 | safeHTML }}</h1>
+			<h1>{{ $h1_cabecera | safeHTML }}</h1>
 			{{ if ne $ex "" }}<p class="lede">{{ $ex }}</p>{{ end }}
 			<dl class="rep-meta">
 				{{ with .Params.authors }}<dt>{{ $t.autores }}</dt><dd>{{ partial "names.html" (dict "v" . "t" $t) }}</dd>{{ end }}

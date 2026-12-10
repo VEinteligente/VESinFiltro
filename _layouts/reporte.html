@@ -8,7 +8,9 @@ layout: default
 {% assign serie_l = t.series[r.series] | default: r.series | default: t.reporte %}
 {% comment %}Hero summary: excerpt_short when there is one, else the excerpt, trimmed{% endcomment %}
 {% assign ex = page.excerpt_short | default: page.excerpt | strip_html | normalize_whitespace | strip | truncatewords: 60 %}
+{% comment %}title_marked: the title with emphasis for the header only (title stays plain for tabs, lists, feeds and sharing). *word* in red, **word** with a highlighter, as on the social images.{% endcomment %}
 {% assign h1 = page.title | remove_first: "Reporte: " | remove_first: "Report: " %}
+{% assign h1_cabecera = h1 %}{% if page.title_marked %}{% assign h1_cabecera = page.title_marked | remove_first: "Reporte: " | remove_first: "Report: " | markdownify | remove: '<p>' | remove: '</p>' | strip %}{% endif %}
 {% assign year = page.date | date: "%Y" %}
 <section class="rep-hero on-dark ht{% unless portada_cabecera %} rep-sin-portada{% endunless %}">
 	<i class="glow" aria-hidden="true"></i>
@@ -17,7 +19,7 @@ layout: default
 		<div class="body">
 			<nav class="crumbs" aria-label="Ruta" style="color:var(--dsec)"><a href="{{ '/reportes/' | relative_url }}" style="color:var(--dsec)">{{ t.nav_reportes }}</a><span aria-hidden="true">/</span><span>{{ serie_l }}</span></nav>
 			<span class="kicker"><i class="sq" aria-hidden="true"></i>{% if r.full_report %}{{ t.adelanto }}{% else %}{{ t.reporte }}{% endif %} · {{ page.date | date: "%Y-%m-%d" }}</span>
-			<h1>{{ h1 }}</h1>
+			<h1>{{ h1_cabecera }}</h1>
 			{% if ex != "" %}<p class="lede">{{ ex }}</p>{% endif %}
 			<dl class="rep-meta">
 				{% if page.authors %}<dt>{{ t.autores }}</dt><dd>{% include names.html v=page.authors t=t %}</dd>{% endif %}
