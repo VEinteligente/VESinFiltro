@@ -1,7 +1,7 @@
 ---
 layout: reporte
 title: "Desde bloqueos y vigilancia hasta la fuga de datos personales, siguen violando los derechos humanos en el entorno digital"
-excerpt: "Reporte de VE sin Filtro por el Día Internacional de los Derechos Humanos. El Estado venezolano sigue violando los derechos humanos de manera generalizada usando tecnología. Aunque 47 sitios web fueron desbloqueados en 2026, 97 siguen bloqueados, la vigilancia sigue activa y los datos personales de los venezolanos siguen desprotegidos frente a filtraciones y hackeos."
+excerpt: "Reporte de VE sin Filtro por el Día Internacional de los Derechos Humanos. El Estado venezolano sigue violando los derechos humanos de manera generalizada usando tecnología. Aunque 47 sitios web fueron desbloqueados en 2026, 96 siguen bloqueados, la vigilancia sigue activa y los datos personales de los venezolanos siguen desprotegidos frente a filtraciones y hackeos."
 permalink: /noticias/2026-12-10-derechos-humanos-entorno-digital/
 date:   2026-12-10 09:00:00 -0400
 categories: report
@@ -52,7 +52,7 @@ article.post-content .vsf-chart .note { margin-top: 10px; font-size: 0.78em; col
 El Estado venezolano sigue violando los derechos humanos de manera generalizada usando tecnología. A pesar de que en los últimos meses Ve sin Filtro ha podido documentar algunos avances, no existen garantías de que la reducción en el número de portales bloqueados no sea revertida; mientras que en otras áreas del ecosistema digital, la vulneración a derechos sigue igual o peor.
 
 <div class="vsf-stats">
-<div class="red"><b>97</b><span>sitios web bloqueados</span></div>
+<div class="red"><b>96</b><span>sitios web bloqueados</span></div>
 <div class="red"><b>134</b><span>dominios bloqueados</span></div>
 <div><b>47</b><span>sitios desbloqueados en 2026</span></div>
 <div class="red"><b>12</b><span>hackeos o filtraciones graves en el último trimestre</span></div>
@@ -75,14 +75,14 @@ Aunque persisten bloqueos a sitios web y plataformas en internet, en 2026 docume
 
 Los desbloqueos más amplios [comenzaron en septiembre](/noticias/2026-10-06-reporte-desbloqueos/), por instrucciones del Ejecutivo en el contexto del diálogo político. 46 sitios web fueron desbloqueados desde septiembre, incluyendo medios y organizaciones que volvieron a estar al alcance de sus audiencias después de años de restricciones, en algunos casos. Este es un paso importante, pero todavía insuficiente para el restablecimiento de las libertades en internet.
 
-De los 142 sitios bloqueados al inicio del año, 46 ya no tienen ningún bloqueo y 96 siguen bloqueados en al menos una operadora. Caraota Digital recuperó sus dos dominios activos pero conserva bloqueado uno abandonado, por lo que cuenta entre los desbloqueados y entre los bloqueados. En mayo se sumó un bloqueo nuevo, el de PBS.
+De los 142 sitios bloqueados al inicio del año, 47 fueron desbloqueados y 95 siguen bloqueados en al menos una operadora. Caraota Digital cuenta como desbloqueado porque sus dominios activos están accesibles y solo conserva bloqueado uno abandonado. En mayo se sumó un bloqueo nuevo, el de PBS.
 
 La apertura se concentró en medios de comunicación, algunas páginas de activismo y de la sociedad civil, plataformas de comunicación, y apenas modificó las restricciones contra sitios políticos. La distribución de los desbloqueos muestra el alcance de la decisión.
 
-<div class="vsf-chart" role="figure" aria-label="Sitios bloqueados y desbloqueados en 2026 por categoría. Noticias: 31 siguen bloqueados, 36 desbloqueados; Anticensura: 29 siguen bloqueados, 0 desbloqueados; Política: 13 siguen bloqueados, 1 desbloqueados; Derechos humanos: 5 siguen bloqueados, 5 desbloqueados; Pornografía: 7 siguen bloqueados, 0 desbloqueados; Comercio: 5 siguen bloqueados, 0 desbloqueados; Economía: 4 siguen bloqueados, 0 desbloqueados; Multimedia: 1 siguen bloqueados, 2 desbloqueados; Redes sociales: 0 siguen bloqueados, 2 desbloqueados; Comunicación: 0 siguen bloqueados, 1 desbloqueados; Salud: 1 siguen bloqueados, 0 desbloqueados; Ofensivo: 1 siguen bloqueados, 0 desbloqueados">
+<div class="vsf-chart" role="figure" aria-label="Sitios bloqueados y desbloqueados en 2026 por categoría. Noticias: 30 siguen bloqueados, 36 desbloqueados; Anticensura: 29 siguen bloqueados, 0 desbloqueados; Política: 13 siguen bloqueados, 1 desbloqueados; Derechos humanos: 5 siguen bloqueados, 5 desbloqueados; Pornografía: 7 siguen bloqueados, 0 desbloqueados; Comercio: 5 siguen bloqueados, 0 desbloqueados; Economía: 4 siguen bloqueados, 0 desbloqueados; Multimedia: 1 siguen bloqueados, 2 desbloqueados; Redes sociales: 0 siguen bloqueados, 2 desbloqueados; Comunicación: 0 siguen bloqueados, 1 desbloqueados; Salud: 1 siguen bloqueados, 0 desbloqueados; Ofensivo: 1 siguen bloqueados, 0 desbloqueados">
 <h4>Sitios que siguen bloqueados y sitios desbloqueados en 2026, por categoría</h4>
 <div class="leg"><span><i class="b" style="background:#d72638"></i>Siguen bloqueados</span><span><i style="background:#3d6fc9"></i>Desbloqueados en 2026</span></div>
-<div class="vc-row"><span class="lbl">Noticias</span><div class="trk"><span class="seg b" style="width:40.72%" title="Noticias: 31 siguen bloqueados">31</span><span class="seg u" style="width:47.28%" title="Noticias: 36 desbloqueados en 2026">36</span></div></div>
+<div class="vc-row"><span class="lbl">Noticias</span><div class="trk"><span class="seg b" style="width:39.41%" title="Noticias: 30 siguen bloqueados">30</span><span class="seg u" style="width:47.28%" title="Noticias: 36 desbloqueados en 2026">36</span></div></div>
 <div class="vc-row"><span class="lbl">Anticensura</span><div class="trk"><span class="seg b" style="width:38.09%" title="Anticensura: 29 siguen bloqueados">29</span></div></div>
 <div class="vc-row"><span class="lbl">Política</span><div class="trk"><span class="seg b" style="width:17.07%" title="Política: 13 siguen bloqueados">13</span><span class="seg u" style="width:1.31%" title="Política: 1 desbloqueados en 2026"></span><span class="end">1</span></div></div>
 <div class="vc-row"><span class="lbl">Derechos humanos</span><div class="trk"><span class="seg b" style="width:6.57%" title="Derechos humanos: 5 siguen bloqueados">5</span><span class="seg u" style="width:6.57%" title="Derechos humanos: 5 desbloqueados en 2026">5</span></div></div>
@@ -103,18 +103,18 @@ El Ejecutivo demostró que podía levantar en poco tiempo restricciones que hab�
 
 ### Qué sigue bloqueado
 
-**97 sitios web siguen bloqueados en al menos una de las principales operadoras [monitoreadas por Ve sin Filtro](https://bloqueos.vesinfiltro.org/), incluyendo 25 sitios web de noticias operativos que están censurados.** Luego de los recientes desbloqueos, la estatal CANTV ya no es el ISP que aplica la mayor cantidad de bloqueos, probablemente por la comunicación imprecisa de CONATEL y aplicación desigual de las medidas por parte de los proveedores e internet.
+**96 sitios web siguen bloqueados en al menos una de las principales operadoras [monitoreadas por Ve sin Filtro](https://bloqueos.vesinfiltro.org/), incluyendo 25 sitios web de noticias operativos que están censurados.** Luego de los recientes desbloqueos, la estatal CANTV ya no es el ISP que aplica la mayor cantidad de bloqueos, probablemente por la comunicación imprecisa de CONATEL y aplicación desigual de las medidas por parte de los proveedores e internet.
 
 
-<div class="vsf-chart" role="figure" aria-label="Sitios bloqueados por proveedor: Digitel 77; Inter 72; Movistar 71; CANTV 69; Netuno 43; Airtek 16">
+<div class="vsf-chart" role="figure" aria-label="Sitios bloqueados por proveedor: Digitel 76; Inter 71; Movistar 71; CANTV 69; Netuno 42; Airtek 16">
 <h4>Sitios bloqueados por proveedor de internet</h4>
-<div class="vc-row"><span class="lbl">Digitel</span><div class="trk"><span class="seg b" style="width:69.86%" title="Digitel: 77 sitios, 93 dominios bloqueados"></span><span class="end">77</span></div></div>
-<div class="vc-row"><span class="lbl">Inter</span><div class="trk"><span class="seg b" style="width:65.32%" title="Inter: 72 sitios, 98 dominios bloqueados"></span><span class="end">72</span></div></div>
+<div class="vc-row"><span class="lbl">Digitel</span><div class="trk"><span class="seg b" style="width:68.95%" title="Digitel: 76 sitios, 93 dominios bloqueados"></span><span class="end">76</span></div></div>
+<div class="vc-row"><span class="lbl">Inter</span><div class="trk"><span class="seg b" style="width:64.41%" title="Inter: 71 sitios, 98 dominios bloqueados"></span><span class="end">71</span></div></div>
 <div class="vc-row"><span class="lbl">Movistar</span><div class="trk"><span class="seg b" style="width:64.41%" title="Movistar: 71 sitios, 80 dominios bloqueados"></span><span class="end">71</span></div></div>
 <div class="vc-row"><span class="lbl">CANTV</span><div class="trk"><span class="seg b" style="width:62.60%" title="CANTV: 69 sitios, 78 dominios bloqueados"></span><span class="end">69</span></div></div>
-<div class="vc-row"><span class="lbl">Netuno</span><div class="trk"><span class="seg b" style="width:39.01%" title="Netuno: 43 sitios, 57 dominios bloqueados"></span><span class="end">43</span></div></div>
+<div class="vc-row"><span class="lbl">Netuno</span><div class="trk"><span class="seg b" style="width:38.11%" title="Netuno: 42 sitios, 57 dominios bloqueados"></span><span class="end">42</span></div></div>
 <div class="vc-row"><span class="lbl">Airtek</span><div class="trk"><span class="seg b" style="width:14.52%" title="Airtek: 16 sitios, 16 dominios bloqueados"></span><span class="end">16</span></div></div>
-<p class="note">97 sitios están bloqueados en al menos un proveedor. Datos de VE sin Filtro al 10 de diciembre de 2026. Consulta cada sitio y su estado por proveedor en <a href="https://bloqueos.vesinfiltro.org/">bloqueos.vesinfiltro.org</a>.</p>
+<p class="note">96 sitios están bloqueados en al menos un proveedor. Datos de VE sin Filtro al 10 de diciembre de 2026. Consulta cada sitio y su estado por proveedor en <a href="https://bloqueos.vesinfiltro.org/">bloqueos.vesinfiltro.org</a>.</p>
 </div>
 
 #### Medios de comunicación
@@ -161,7 +161,7 @@ Zello, una app con una función similar a radios walkie-talkie, sigue bloqueada 
 
 | Categoría | Sitios bloqueados (todos) | Sitios bloqueados (solo activos) | Sitios desbloqueados en 2026 | Dominios bloqueados |
 |---|---|---|---|---|
-| Noticias | 31 | 25 | 36 | 40 |
+| Noticias | 30 | 25 | 36 | 40 |
 | Anticensura | 29 | 29 | 0 | 31 |
 | Comercio | 5 | 5 | 0 | 27 |
 | Política | 13 | 7 | 1 | 17 |
@@ -176,7 +176,7 @@ Zello, una app con una función similar a radios walkie-talkie, sigue bloqueada 
 | Alojamiento | 0 | 0 | 0 | 0 |
 | Cultura | 0 | 0 | 0 | 0 |
 | Otros | 0 | 0 | 0 | 0 |
-| **Total** | **97** | **81** | **47** | **134** |
+| **Total** | **96** | **81** | **47** | **134** |
 {: .vsf-table .vsf-numbers}
 
 </div>
