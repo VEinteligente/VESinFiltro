@@ -1,13 +1,15 @@
 <script>
 (function () {
-  // "En esta publicación": the article's own h2 headings, when there are two or more.
+  // "En esta publicación": the article's own h2 headings, when there are two or more,
+  // with their h3 subheadings indented under them.
   var nav = document.querySelector('.post-toc, .rp-toc');
-  var hs = document.querySelectorAll('.prose h2[id]');
-  if (nav && hs.length >= 2) {
+  var hs = document.querySelectorAll('.prose h2[id], .prose h3[id]');
+  if (nav && document.querySelectorAll('.prose h2[id]').length >= 2) {
     var box = nav.querySelector('div') || nav.querySelector('ul');
     hs.forEach(function (h) {
       var a = document.createElement('a');
       a.href = '#' + h.id; a.textContent = h.textContent;
+      if (h.tagName === 'H3') a.className = 'sub';
       if (box.tagName === 'UL') { var li = document.createElement('li'); li.appendChild(a); box.appendChild(li); } else { box.appendChild(a); }
     });
     nav.hidden = false;
