@@ -34,13 +34,13 @@ Los cambios políticos posteriores a la captura de Nicolás Maduro el 3 de enero
 
 Aunque persisten bloqueos a sitios web y plataformas en internet, en 2026 documentamos el levantamiento de 46 de ellos. El primero fue el desbloqueo de X.com que, aunque fue gradual, comenzó el 25 de junio, luego de la intensa presión de la sociedad civil, de los gobiernos de varios países e instituciones como la [Misión de Determinación de los Hechos sobre Venezuela de la ONU](https://www.ohchr.org/es/statements-and-speeches/2026/06/statement-independent-international-fact-finding-mission-bolivarian).
 
-Los desbloqueos más amplios comenzaron en septiembre, por instrucciones del Ejecutivo en el contexto del diálogo político. 46 sitios web fueron desbloqueados desde septiembre, incluyendo medios y organizaciones que volvieron a estar al alcance de sus audiencias después de años de restricciones, en algunos casos. Este es un paso importante, pero todavía insuficiente para el restablecimiento de las libertades en internet.
+Los desbloqueos más amplios [comenzaron en septiembre](/noticias/2026-10-06-reporte-desbloqueos/), por instrucciones del Ejecutivo en el contexto del diálogo político. 46 sitios web fueron desbloqueados desde septiembre, incluyendo medios y organizaciones que volvieron a estar al alcance de sus audiencias después de años de restricciones, en algunos casos. Este es un paso importante, pero todavía insuficiente para el restablecimiento de las libertades en internet.
 
 La apertura se concentró en medios de comunicación, algunas páginas de activismo y de la sociedad civil, plataformas de comunicación, y apenas modificó las restricciones contra sitios políticos. La distribución de los desbloqueos muestra el alcance de la decisión.
 
 La implementación ha sido un poco dispareja entre proveedores de internet (ISP) y también observamos cambios y ajustes posteriores. Movistar volvió a bloquear Radio Fe y Alegría Noticias y PBS después de breves períodos de acceso.
 
-El Ejecutivo demostró que podía levantar en poco tiempo restricciones que habían durado años y conserva la capacidad de volver a imponerlas. Una garantía de no repetición exige modificar esa facultad, publicar las órdenes que dieron origen a los bloqueos y dar a las personas una vía efectiva para impugnarlas.
+El Ejecutivo demostró que podía levantar en poco tiempo restricciones que habían durado años y conserva la capacidad de volver a imponerlas. Una [garantía de no repetición](/noticias/2026-09-25-garatias-desbloqueo/) exige modificar esa facultad, publicar las órdenes que dieron origen a los bloqueos y dar a las personas una vía efectiva para impugnarlas.
 
 ### Qué sigue bloqueado
 
@@ -89,7 +89,7 @@ Al menos 31 dominios en esta categoría siguen bloqueados. Once registraron leva
 
 Persisten bloqueos contra dominios de Proton VPN, Psiphon, NordVPN, Mullvad y Tor, entre otros. Según la dirección afectada, la restricción puede dificultar la descarga, el registro o el inicio de sesión de algunos de estos servicios. Eso limita las opciones de quienes necesitan proteger su navegación o recuperar acceso a información censurada.
 
-Que las autoridades mantengan los bloqueos contra servicios de VPN y otras herramientas usadas para evadir la censura en internet es una señal de que no tienen intenciones de abandonar los bloqueos como política de Estado. Apunta más bien a que desean mantener la censura contra ciertos sitios web y posiblemente aumentar los bloqueos si lo consideran necesario y las condiciones políticas lo permiten.
+Que las autoridades [mantengan los bloqueos contra servicios de VPN](/noticias/2026-11-26-desbloqueo-vpn/) y otras herramientas usadas para evadir la censura en internet es una señal de que no tienen intenciones de abandonar los bloqueos como política de Estado. Apunta más bien a que desean mantener la censura contra ciertos sitios web y posiblemente aumentar los bloqueos si lo consideran necesario y las condiciones políticas lo permiten.
 
 Ante la necesidad de poder acceder a medios y páginas web bloqueadas recomendamos tener siempre uno o dos VPN instalados y probados que sí funcionen en nuestros proveedores de internet.
 
@@ -127,7 +127,7 @@ Zello, una app con una función similar a radios walkie-talkie, sigue bloqueada 
 
 ### Otras formas de censura
 
-Desde Ve sin Filtro ha sido posible identificar actores aparentemente trabajando para el Estado y para intereses económicos cercanos a este que han intentado censurar informaciones de medios y periodistas en plataformas de redes sociales, mediante el abuso de sistemas de denuncia por violaciones de derechos de autor.
+Desde Ve sin Filtro ha sido posible identificar actores aparentemente trabajando para el Estado y para intereses económicos cercanos a este que han intentado censurar informaciones de medios y periodistas en plataformas de redes sociales, mediante el [abuso de sistemas de denuncia por violaciones de derechos de autor](/noticias/2026-10-28-censura-reclamos-falsos-derechos-de-autor/).
 
 A estos se suman trolls de derechos de autor que buscan monetizar el uso de prácticas legales abusivas con una cuestionable propiedad intelectual sobre ciertos contenidos; lo que se diferencia de reclamos justificados de quienes tienen los derechos de imágenes o videos.
 
@@ -145,17 +145,17 @@ Sin una ley de protección de datos personales ni una autoridad competente que l
 
 El Estado concentra algunas de las informaciones más sensibles que pueden ser tratados por terceros, incluyendo nuestros datos biométricos, financieros, de salud, entre otros.
 
-Solo en el último trimestre de 2026 hemos observado al menos 12 hackeos o filtraciones muy graves a entidades públicas como el SAIME, INTT, SAREN, TSJ, IPASME, entre otros. La gran mayoría de estas fueron confirmadas o hay alta confianza de que son reales, aunque no se puedan confirmar todos los detalles que alegan los actores de amenaza.
+Solo en el último trimestre de 2026 hemos observado al menos 12 hackeos o filtraciones muy graves a entidades públicas como el SAIME, INTT, SAREN, [TSJ](/noticias/2026-11-06-filtracion-correos-tsj/), IPASME, entre otros. La gran mayoría de estas fueron confirmadas o hay alta confianza de que son reales, aunque no se puedan confirmar todos los detalles que alegan los actores de amenaza.
 
 En ninguno de estos casos, como tampoco ha hecho en casos anteriores ha aclarado la situación o respondido de manera responsable a estos incidentes. Más de una vez, entidades públicas fueron vulneradas de forma repetida y la entidad responsable de coordinar la respuesta a incidentes de seguridad, VenCERT, parte de SUSCERTE, con frecuencia no responde a alertas de vulnerabilidades.
 
-Las vulneraciones al SAIME son excepcionalmente graves. Si se confirma lo que alega el actor responsable del hackeo, estarían en riesgo todos los datos de identidad de los venezolanos, datos biométricos incluyendo fotos y las 10 huellas dactilares, firmas digitalizadas, toda la información de pasaportes, todos los movimientos migratorios (entradas y salidas al país), datos filiatorios y más; incluyendo datos de menores de edad.
+Las [vulneraciones al SAIME](/noticias/2026-11-29-domingo-negro-ciberseguridad/) son excepcionalmente graves. Si se confirma lo que alega el actor responsable del hackeo, estarían en riesgo todos los datos de identidad de los venezolanos, datos biométricos incluyendo fotos y las 10 huellas dactilares, firmas digitalizadas, toda la información de pasaportes, todos los movimientos migratorios (entradas y salidas al país), datos filiatorios y más; incluyendo datos de menores de edad.
 
 Mientras esto todavía está siendo analizado, SAIME anuncia que va a permitir recuperar credenciales de acceso mediante reconocimiento facial.
 
 Si estos datos incluyendo el juego todas las huellas dactilares, llegaran a estar públicamente accesibles, el impacto sería irreversible. Y probablemente obligaría a cambiar como el Estado y empresas validan documentos y transacciones cuando una firma no es suficiente.
 
-Por otro lado, es alarmante que distintos actores de amenaza estén ofreciendo la base de datos del sistema del INTT incluyendo contraseñas. Estas contraseñas están protegidas tan débilmente que es trivial obtenerlas en la mayoría de los casos (MD5 sin *salt*). Esto junto a correos electrónicos, datos de identificación como número de cédula, licencias y vehículos y el tipo de sangre.
+Por otro lado, es alarmante que distintos actores de amenaza estén ofreciendo la [base de datos del sistema del INTT](/noticias/2026-11-25-filtracion-datos-intt/) incluyendo contraseñas. Estas contraseñas están protegidas tan débilmente que es trivial obtenerlas en la mayoría de los casos (MD5 sin *salt*). Esto junto a correos electrónicos, datos de identificación como número de cédula, licencias y vehículos y el tipo de sangre.
 
 Frente a la [filtración de las contraseñas](https://conexionsegura.org/guias/que-hacer-ante-una-filtracion/) y otros datos de usuarios del INTT, recomendamos que los usuarios cambien su contraseña en cualquier servicio o página web donde utilicen una clave igual o similar, comenzando por sus correos electrónicos, y [activar verificación de dos pasos](https://conexionsegura.org/guias/verificacion-en-dos-pasos/). Es importante [utilizar contraseñas seguras y únicas](https://conexionsegura.org/guias/contrasenas-seguras/) y estar [alerta ante posibles engaños](https://conexionsegura.org/guias/protegete-del-phishing/) que puedan usar la información filtrada para parecer genuinos.
 
@@ -167,7 +167,7 @@ El Estado mismo ha vulnerado plataformas relacionadas a movimientos políticos d
 
 A pesar de la decisión de levantar algunos bloqueos, las capacidades de vigilancia siguen activas y no han sido desautorizadas las prácticas que Ve sin Filtro ha denunciado en reportes anteriores.
 
-En el reporte “Los vigilantes en la mira”, VE sin Filtro y DFRLab documentaron interceptación de telecomunicaciones, monitoreo de redes sociales y registros de dispositivos en puestos de control y centros de detención, el preocupante alcance de los sistemas de videovigilancia y su abuso, los ataques informáticos de actores del Estado alineados con este y el uso de drones para vigilar e intimidar manifestaciones públicas.
+En el reporte [“Los vigilantes en la mira”](/noticias/vigilantes-en-la-mira/), VE sin Filtro y DFRLab documentaron interceptación de telecomunicaciones, monitoreo de redes sociales y registros de dispositivos en puestos de control y centros de detención, el preocupante alcance de los sistemas de videovigilancia y su abuso, los ataques informáticos de actores del Estado alineados con este y el uso de drones para vigilar e intimidar manifestaciones públicas.
 
 La investigación abarca el período inmediatamente posterior al 3 de enero. La Misión Internacional Independiente de [Determinación de los Hechos de la ONU](https://docs.un.org/es/A/HRC/RES/63/24) observó una disminución de las detenciones arbitrarias por motivos políticos y documentó la persistencia de vigilancia, obstáculos al periodismo y detenciones breves para intimidar.
 
@@ -217,7 +217,7 @@ El Estado necesita asumir su responsabilidad por salvaguardar los datos personal
 
 ### La reforma legal para recuperar el espacio cívico
 
-**La Ley contra el Odio** debe derogarse integralmente. Su artículo 20 contempla penas de 10 a 20 años y el artículo 22 prevé sanciones que pueden alcanzar a medios electrónicos. La derogación debe acompañarse de una revisión de los procesos iniciados por expresiones protegidas y de medidas de reparación. Reiteramos también la exigencia del Manifiesto por la Libertad de Expresión de derogar la **Ley de Fiscalización de ONG, la Ley Simón Bolívar y la Ley Antibloqueo** para restituir las libertades de asociación, reunión y participación.
+**[La Ley contra el Odio](/noticias/2026-10-28-ley-contra-el-odio/)** debe derogarse integralmente. Su artículo 20 contempla penas de 10 a 20 años y el artículo 22 prevé sanciones que pueden alcanzar a medios electrónicos. La derogación debe acompañarse de una revisión de los procesos iniciados por expresiones protegidas y de medidas de reparación. Reiteramos también la exigencia del [Manifiesto por la Libertad de Expresión](/noticias/2026-09-01-ManifiestoLibertadExpresion/) de derogar la **Ley de Fiscalización de ONG, la Ley Simón Bolívar y la Ley Antibloqueo** para restituir las libertades de asociación, reunión y participación.
 
 **La Ley Resorte** debe sustituirse por un marco que proteja la libertad de expresión y el pluralismo. Su artículo 27 combina prohibiciones vagas con la obligación de restringir contenidos a solicitud del regulador.
 
