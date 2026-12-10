@@ -1,7 +1,7 @@
 ---
 layout: reporte
 title: "Desde bloqueos y vigilancia hasta la fuga de datos personales, siguen violando los derechos humanos en el entorno digital"
-excerpt: "Reporte de VE sin Filtro por el Día Internacional de los Derechos Humanos. El Estado venezolano sigue violando los derechos humanos de manera generalizada usando tecnología. Aunque 46 sitios web fueron desbloqueados en 2026, 97 siguen bloqueados, la vigilancia sigue activa y los datos personales de los venezolanos siguen desprotegidos frente a filtraciones y hackeos."
+excerpt: "Reporte de VE sin Filtro por el Día Internacional de los Derechos Humanos. El Estado venezolano sigue violando los derechos humanos de manera generalizada usando tecnología. Aunque 47 sitios web fueron desbloqueados en 2026, 97 siguen bloqueados, la vigilancia sigue activa y los datos personales de los venezolanos siguen desprotegidos frente a filtraciones y hackeos."
 permalink: /noticias/2026-12-10-derechos-humanos-entorno-digital/
 date:   2026-12-10 09:00:00 -0400
 categories: report
@@ -54,7 +54,7 @@ El Estado venezolano sigue violando los derechos humanos de manera generalizada 
 <div class="vsf-stats">
 <div class="red"><b>97</b><span>sitios web bloqueados</span></div>
 <div class="red"><b>134</b><span>dominios bloqueados</span></div>
-<div><b>46</b><span>sitios desbloqueados en 2026</span></div>
+<div><b>47</b><span>sitios desbloqueados en 2026</span></div>
 <div class="red"><b>12</b><span>hackeos o filtraciones graves en el último trimestre</span></div>
 <div><b>23</b><span>casos de reclamos abusivos por derechos de autor atendidos</span></div>
 </div>
@@ -71,7 +71,7 @@ El año 2026 comenzó con restricciones acumuladas durante más de 10 años, con
 
 Los cambios políticos posteriores a la captura de Nicolás Maduro el 3 de enero abrieron algunos espacios de interlocución. VE sin Filtro solicitó a la Comisión Nacional de Telecomunicaciones (CONATEL) el cese de la censura e hicimos una solicitud de información pública sobre los bloqueos, que como en años anteriores no fue respondida. También presentamos al Programa para la Paz y la Convivencia Democrática una propuesta de levantamiento general de las restricciones arbitrarias, junto con medidas para proteger la privacidad de las comunicaciones.
 
-Aunque persisten bloqueos a sitios web y plataformas en internet, en 2026 documentamos el levantamiento de 46 de ellos. El primero fue el desbloqueo de X.com que, aunque fue gradual, comenzó el 25 de junio, luego de la intensa presión de la sociedad civil, de los gobiernos de varios países e instituciones como la [Misión de Determinación de los Hechos sobre Venezuela de la ONU](https://www.ohchr.org/es/statements-and-speeches/2026/06/statement-independent-international-fact-finding-mission-bolivarian).
+Aunque persisten bloqueos a sitios web y plataformas en internet, en 2026 documentamos el levantamiento de 47 de ellos. El primero fue el desbloqueo de X.com que, aunque fue gradual, comenzó el 25 de junio, luego de la intensa presión de la sociedad civil, de los gobiernos de varios países e instituciones como la [Misión de Determinación de los Hechos sobre Venezuela de la ONU](https://www.ohchr.org/es/statements-and-speeches/2026/06/statement-independent-international-fact-finding-mission-bolivarian).
 
 Los desbloqueos más amplios [comenzaron en septiembre](/noticias/2026-10-06-reporte-desbloqueos/), por instrucciones del Ejecutivo en el contexto del diálogo político. 46 sitios web fueron desbloqueados desde septiembre, incluyendo medios y organizaciones que volvieron a estar al alcance de sus audiencias después de años de restricciones, en algunos casos. Este es un paso importante, pero todavía insuficiente para el restablecimiento de las libertades en internet.
 
