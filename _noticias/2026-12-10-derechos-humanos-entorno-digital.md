@@ -20,12 +20,44 @@ report:
 ---
 <style>
 /* Call to action to the blocking list on bloqueos.vesinfiltro.org */
-article.post-content .vsf-cta { margin: 8px 0 32px; padding: 20px 22px; border: 1px solid var(--border); border-left: 4px solid var(--burg); background: var(--surface); display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
+article.post-content .vsf-cta { margin: 36px 0 8px; padding: 20px 22px; border: 1px solid var(--border); border-left: 4px solid var(--burg); background: var(--surface); display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; }
 article.post-content .vsf-cta p { margin: 0; flex: 1 1 320px; }
 article.post-content .vsf-cta .btn { flex: 0 0 auto; }
+/* Key figures strip, as in the 2026-10-06 report */
+article.post-content .vsf-stats { display: flex; flex-wrap: wrap; margin: 6px 0 30px; border-top: 2px solid var(--text); border-bottom: 1px solid var(--border); }
+article.post-content .vsf-stats > div { flex: 1 1 140px; padding: 14px 16px; border-right: 1px solid var(--border); }
+article.post-content .vsf-stats > div:last-child { border-right: 0; }
+article.post-content .vsf-stats b { display: block; font-size: 2.6em; font-weight: 700; line-height: 1; letter-spacing: -0.03em; color: var(--text); }
+article.post-content .vsf-stats .red b { color: #d72638; }
+article.post-content .vsf-stats span { display: block; margin-top: 6px; font-size: 0.76em; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--sec); }
+/* Horizontal bar charts. Red = still blocked, blue = unblocked in 2026 (CVD-checked pair) */
+article.post-content .vsf-chart { margin: 10px 0 34px; }
+article.post-content .vsf-chart h4 { margin: 0 0 4px; }
+article.post-content .vsf-chart .cap { margin: 0 0 14px; font-size: 0.84em; color: var(--sec); }
+article.post-content .vsf-chart .leg { display: flex; gap: 18px; margin: 0 0 12px; font-size: 0.84em; color: var(--sec); }
+article.post-content .vsf-chart .leg i { display: inline-block; width: 12px; height: 12px; border-radius: 2px; margin-right: 6px; vertical-align: -1px; }
+article.post-content .vsf-chart .vc-row { display: grid; grid-template-columns: 9.5em 1fr; align-items: center; gap: 12px; min-height: 30px; }
+article.post-content .vsf-chart .lbl { font-size: 0.86em; text-align: right; color: var(--text); }
+article.post-content .vsf-chart .trk { display: flex; align-items: center; gap: 2px; height: 20px; border-left: 1px solid var(--border); }
+article.post-content .vsf-chart .seg { height: 20px; min-width: 3px; display: flex; align-items: center; justify-content: flex-end; padding: 0 6px; font-size: 0.74em; font-weight: 600; color: #fff; cursor: default; }
+article.post-content .vsf-chart .seg:last-of-type { border-radius: 0 4px 4px 0; }
+article.post-content .vsf-chart .seg:hover { filter: brightness(1.12); }
+article.post-content .vsf-chart .b { background: #d72638; }
+article.post-content .vsf-chart .u { background: #3d6fc9; }
+article.post-content .vsf-chart .end { font-size: 0.8em; font-weight: 600; color: var(--text); padding-left: 6px; }
+article.post-content .vsf-chart .note { margin-top: 10px; font-size: 0.78em; color: var(--faint); }
+@media (max-width: 560px) { article.post-content .vsf-chart .vc-row { grid-template-columns: 7em 1fr; } }
 </style>
 
 El Estado venezolano sigue violando los derechos humanos de manera generalizada usando tecnología. A pesar de que en los últimos meses Ve sin Filtro ha podido documentar algunos avances, no existen garantías de que la reducción en el número de portales bloqueados no sea revertida; mientras que en otras áreas del ecosistema digital, la vulneración a derechos sigue igual o peor.
+
+<div class="vsf-stats">
+<div class="red"><b>97</b><span>sitios web bloqueados</span></div>
+<div class="red"><b>134</b><span>dominios bloqueados</span></div>
+<div><b>46</b><span>sitios desbloqueados en 2026</span></div>
+<div class="red"><b>12</b><span>hackeos o filtraciones graves en el último trimestre</span></div>
+<div><b>23</b><span>casos de reclamos abusivos por derechos de autor atendidos</span></div>
+</div>
 
 El cambio en la conducción del poder y los avances producto de las presiones de la sociedad civil no han acabado con los mecanismos de censura ni de vigilancia. Ambos siguen operativos.
 
@@ -45,6 +77,24 @@ Los desbloqueos más amplios [comenzaron en septiembre](/noticias/2026-10-06-rep
 
 La apertura se concentró en medios de comunicación, algunas páginas de activismo y de la sociedad civil, plataformas de comunicación, y apenas modificó las restricciones contra sitios políticos. La distribución de los desbloqueos muestra el alcance de la decisión.
 
+<div class="vsf-chart" role="figure" aria-label="Sitios bloqueados y desbloqueados en 2026 por categoría. Noticias: 31 siguen bloqueados, 36 desbloqueados; Anticensura: 29 siguen bloqueados, 0 desbloqueados; Política: 13 siguen bloqueados, 1 desbloqueados; Derechos humanos: 5 siguen bloqueados, 5 desbloqueados; Pornografía: 7 siguen bloqueados, 0 desbloqueados; Comercio: 5 siguen bloqueados, 0 desbloqueados; Economía: 4 siguen bloqueados, 0 desbloqueados; Multimedia: 1 siguen bloqueados, 2 desbloqueados; Redes sociales: 0 siguen bloqueados, 2 desbloqueados; Comunicación: 0 siguen bloqueados, 1 desbloqueados; Salud: 1 siguen bloqueados, 0 desbloqueados; Ofensivo: 1 siguen bloqueados, 0 desbloqueados">
+<h4>Sitios que siguen bloqueados y sitios desbloqueados en 2026, por categoría</h4>
+<div class="leg"><span><i class="b" style="background:#d72638"></i>Siguen bloqueados</span><span><i style="background:#3d6fc9"></i>Desbloqueados en 2026</span></div>
+<div class="vc-row"><span class="lbl">Noticias</span><div class="trk"><span class="seg b" style="width:40.72%" title="Noticias: 31 siguen bloqueados">31</span><span class="seg u" style="width:47.28%" title="Noticias: 36 desbloqueados en 2026">36</span></div></div>
+<div class="vc-row"><span class="lbl">Anticensura</span><div class="trk"><span class="seg b" style="width:38.09%" title="Anticensura: 29 siguen bloqueados">29</span></div></div>
+<div class="vc-row"><span class="lbl">Política</span><div class="trk"><span class="seg b" style="width:17.07%" title="Política: 13 siguen bloqueados">13</span><span class="seg u" style="width:1.31%" title="Política: 1 desbloqueados en 2026"></span><span class="end">1</span></div></div>
+<div class="vc-row"><span class="lbl">Derechos humanos</span><div class="trk"><span class="seg b" style="width:6.57%" title="Derechos humanos: 5 siguen bloqueados">5</span><span class="seg u" style="width:6.57%" title="Derechos humanos: 5 desbloqueados en 2026">5</span></div></div>
+<div class="vc-row"><span class="lbl">Pornografía</span><div class="trk"><span class="seg b" style="width:9.19%" title="Pornografía: 7 siguen bloqueados">7</span></div></div>
+<div class="vc-row"><span class="lbl">Comercio</span><div class="trk"><span class="seg b" style="width:6.57%" title="Comercio: 5 siguen bloqueados">5</span></div></div>
+<div class="vc-row"><span class="lbl">Economía</span><div class="trk"><span class="seg b" style="width:5.25%" title="Economía: 4 siguen bloqueados">4</span></div></div>
+<div class="vc-row"><span class="lbl">Multimedia</span><div class="trk"><span class="seg b" style="width:1.31%" title="Multimedia: 1 siguen bloqueados"></span><span class="seg u" style="width:2.63%" title="Multimedia: 2 desbloqueados en 2026"></span><span class="end">1 + 2</span></div></div>
+<div class="vc-row"><span class="lbl">Redes sociales</span><div class="trk"><span class="seg u" style="width:2.63%" title="Redes sociales: 2 desbloqueados en 2026"></span><span class="end">2</span></div></div>
+<div class="vc-row"><span class="lbl">Comunicación</span><div class="trk"><span class="seg u" style="width:1.31%" title="Comunicación: 1 desbloqueados en 2026"></span><span class="end">1</span></div></div>
+<div class="vc-row"><span class="lbl">Salud</span><div class="trk"><span class="seg b" style="width:1.31%" title="Salud: 1 siguen bloqueados"></span><span class="end">1</span></div></div>
+<div class="vc-row"><span class="lbl">Ofensivo</span><div class="trk"><span class="seg b" style="width:1.31%" title="Ofensivo: 1 siguen bloqueados"></span><span class="end">1</span></div></div>
+<p class="note">Sitios bloqueados en al menos uno de los proveedores monitoreados, incluidos sitios inactivos. Datos de VE sin Filtro al 10 de diciembre de 2026. Las cifras por categoría están en la tabla de abajo.</p>
+</div>
+
 La implementación ha sido un poco dispareja entre proveedores de internet (ISP) y también observamos cambios y ajustes posteriores. Movistar volvió a bloquear Radio Fe y Alegría Noticias y PBS después de breves períodos de acceso.
 
 El Ejecutivo demostró que podía levantar en poco tiempo restricciones que habían durado años y conserva la capacidad de volver a imponerlas. Una [garantía de no repetición](/noticias/2026-09-25-garatias-desbloqueo/) exige modificar esa facultad, publicar las órdenes que dieron origen a los bloqueos y dar a las personas una vía efectiva para impugnarlas.
@@ -53,24 +103,16 @@ El Ejecutivo demostró que podía levantar en poco tiempo restricciones que hab�
 
 **97 sitios web siguen bloqueados en al menos una de las principales operadoras [monitoreadas por Ve sin Filtro](https://bloqueos.vesinfiltro.org/), incluyendo 26 sitios web de noticias operativos que están censurados.** Luego de los recientes desbloqueos, la estatal CANTV ya no es el ISP que aplica la mayor cantidad de bloqueos, probablemente por la comunicación imprecisa de CONATEL y aplicación desigual de las medidas por parte de los proveedores e internet.
 
-<div class="table-responsive" markdown="1">
 
-| ISP | Sitios bloqueados | Dominios bloqueados |
-|---|---|---|
-| CANTV | 69 | 78 |
-| Movistar | 71 | 80 |
-| Digitel | 77 | 93 |
-| Inter | 72 | 98 |
-| Netuno | 43 | 57 |
-| Airtek | 16 | 16 |
-| **En al menos un ISP** | **97** | **134** |
-{: .vsf-table .vsf-numbers}
-
-</div>
-
-<div class="vsf-cta">
-<p><b>¿Está bloqueado un sitio en tu proveedor de internet?</b> Consulta la lista completa de sitios y dominios bloqueados en Venezuela, con la técnica de bloqueo y su estado en cada proveedor, en bloqueos.vesinfiltro.org.</p>
-<a class="btn btn--solid" href="https://bloqueos.vesinfiltro.org/">Ver la lista de bloqueos</a>
+<div class="vsf-chart" role="figure" aria-label="Sitios bloqueados por proveedor: Digitel 77; Inter 72; Movistar 71; CANTV 69; Netuno 43; Airtek 16">
+<h4>Sitios bloqueados por proveedor de internet</h4>
+<div class="vc-row"><span class="lbl">Digitel</span><div class="trk"><span class="seg b" style="width:69.86%" title="Digitel: 77 sitios, 93 dominios bloqueados"></span><span class="end">77</span></div></div>
+<div class="vc-row"><span class="lbl">Inter</span><div class="trk"><span class="seg b" style="width:65.32%" title="Inter: 72 sitios, 98 dominios bloqueados"></span><span class="end">72</span></div></div>
+<div class="vc-row"><span class="lbl">Movistar</span><div class="trk"><span class="seg b" style="width:64.41%" title="Movistar: 71 sitios, 80 dominios bloqueados"></span><span class="end">71</span></div></div>
+<div class="vc-row"><span class="lbl">CANTV</span><div class="trk"><span class="seg b" style="width:62.60%" title="CANTV: 69 sitios, 78 dominios bloqueados"></span><span class="end">69</span></div></div>
+<div class="vc-row"><span class="lbl">Netuno</span><div class="trk"><span class="seg b" style="width:39.01%" title="Netuno: 43 sitios, 57 dominios bloqueados"></span><span class="end">43</span></div></div>
+<div class="vc-row"><span class="lbl">Airtek</span><div class="trk"><span class="seg b" style="width:14.52%" title="Airtek: 16 sitios, 16 dominios bloqueados"></span><span class="end">16</span></div></div>
+<p class="note">97 sitios están bloqueados en al menos un proveedor. Datos de VE sin Filtro al 10 de diciembre de 2026. Consulta cada sitio y su estado por proveedor en <a href="https://bloqueos.vesinfiltro.org/">bloqueos.vesinfiltro.org</a>.</p>
 </div>
 
 #### Medios de comunicación
@@ -240,3 +282,8 @@ La Ley sobre **Protección a la Privacidad de las Comunicaciones** debe actualiz
 Este 10 de diciembre, exigimos a CONATEL que levante los bloqueos arbitrarios y publique las decisiones que los originaron. Exigimos a la Asamblea Nacional una agenda pública de reformas, con plazos y participación de la sociedad civil.
 
 La recuperación democrática requiere que las personas puedan discutir asuntos públicos, reunirse, investigar al poder y comunicarse en privado con garantías que puedan hacer valer. Cuando esos derechos sean vulnerados, el Estado debe responder ante una autoridad independiente y garantizar la reparación.
+
+<div class="vsf-cta">
+<p><b>¿Está bloqueado un sitio en tu proveedor de internet?</b> Consulta la lista completa de sitios y dominios bloqueados en Venezuela, con la técnica de bloqueo y su estado en cada proveedor, en bloqueos.vesinfiltro.org.</p>
+<a class="btn btn--solid" href="https://bloqueos.vesinfiltro.org/">Ver la lista de bloqueos</a>
+</div>
