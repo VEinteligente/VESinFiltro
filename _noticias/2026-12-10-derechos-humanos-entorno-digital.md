@@ -141,7 +141,7 @@ El sitio web de Vente Venezuela sigue bloqueado en Inter y Airtek. Los dominios 
 
 #### Privacidad y herramientas anticensura
 
-Al menos 31 dominios en esta categoría siguen bloqueados. Once registraron levantamientos en Airtek y conservan restricciones en otras redes, por lo que no parece ser una instrucción de las autoridades.
+Al menos 31 dominios en esta categoría siguen bloqueados. Trece registraron levantamientos en Airtek y conservan restricciones en otras redes, por lo que no parece ser una instrucción de las autoridades.
 
 Persisten bloqueos contra dominios de Proton VPN, Psiphon, NordVPN, Mullvad y Tor, entre otros. Según la dirección afectada, la restricción puede dificultar la descarga, el registro o el inicio de sesión de algunos de estos servicios. Eso limita las opciones de quienes necesitan proteger su navegación o recuperar acceso a información censurada.
 
