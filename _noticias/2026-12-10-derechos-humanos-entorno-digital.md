@@ -135,7 +135,7 @@ En septiembre fueron desbloqueados la mayoría de los sitios web relacionados co
 
 #### Política y participación electoral
 
-13 sitios web y 17 dominios en total siguen bloqueados. Solo CNE Vote quedó accesible en las seis redes. Resultados CONVZLA, con los resultados electorales de 2024 totalizados por Vente Venezuela, permanece bloqueado en al menos 5 ISP; otros dominios similares creados para evadir la censura también están bloqueados a pesar de que muchas de esas otras páginas ya no están activas.
+13 sitios web y 17 dominios en total siguen bloqueados. Resultados CONVZLA, con los resultados electorales de 2024 totalizados por Vente Venezuela permanece bloqueado en al menos 5 ISP, otros dominios similares creados para evadir la censura también están bloqueados a pesar de que muchas de esas otras páginas ya no están activas. 
 
 El sitio web de Vente Venezuela sigue bloqueado en Inter y Airtek. Los dominios del proceso de primarias y sitios web independientes con resultados electorales están bloqueados también. La permanencia de restricciones sobre sitios de partidos, centros de votación y resultados importa de cara a cualquier proceso electoral futuro. Las personas deben poder consultar y contrastar esa información en condiciones de igualdad.
 
@@ -153,7 +153,7 @@ También recomendamos [Noticias Sin Filtro](https://noticiassinfiltro.com/), una
 
 #### Herramientas de comunicación, multimedia y redes sociales
 
-Se desbloquean casi todas las redes sociales y plataformas de comunicación que estaban bloqueadas en Venezuela. X.com fue desbloqueada luego del doble terremoto sufrido en junio. Otras herramientas desbloqueadas incluyen: Signal, Reddit que tenía años bloqueada solo en Movistar, SoundCloud, Livestream y el dominio de enlaces de X, t.co.
+Se desbloquearon casi todas las redes sociales y plataformas de comunicación que estaban bloqueadas en Venezuela. X.com fue desbloqueada luego del doble terremoto sufrido en junio. Otras herramientas desbloqueadas incluyen: Signal, Reddit que tenía años bloqueada solo en Movistar, SoundCloud, Livestream y el dominio de enlaces de X, t.co.
 
 Zello, una app con una función similar a radios walkie-talkie, sigue bloqueada en tres operadoras, incluyendo la estatal CANTV. Fue bloqueada inicialmente por su uso durante las protestas de 2014.
 
@@ -183,7 +183,7 @@ Zello, una app con una función similar a radios walkie-talkie, sigue bloqueada 
 
 ### Otras formas de censura
 
-Desde Ve sin Filtro ha sido posible identificar actores aparentemente trabajando para el Estado y para intereses económicos cercanos a este que han intentado censurar informaciones de medios y periodistas en plataformas de redes sociales, mediante el [abuso de sistemas de denuncia por violaciones de derechos de autor](/noticias/2026-10-28-censura-reclamos-falsos-derechos-de-autor/).
+Desde Ve sin Filtro hemos identificado a actores aparentemente trabajando para el Estado y para intereses económicos cercanos a este que han intentado censurar informaciones de medios y periodistas en plataformas de redes sociales, mediante el [abuso de sistemas de denuncia por violaciones de derechos de autor](/noticias/2026-10-28-censura-reclamos-falsos-derechos-de-autor/).
 
 A estos se suman trolls de derechos de autor que buscan monetizar el uso de prácticas legales abusivas con una cuestionable propiedad intelectual sobre ciertos contenidos; lo que se diferencia de reclamos justificados de quienes tienen los derechos de imágenes o videos.
 
